@@ -1,0 +1,1 @@
+export default function b2b() { return <div>app/(admin)/admin/b2b</div>; }

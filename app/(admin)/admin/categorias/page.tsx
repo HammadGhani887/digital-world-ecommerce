@@ -1,0 +1,1 @@
+export default function categorias() { return <div>app/(admin)/admin/categorias</div>; }

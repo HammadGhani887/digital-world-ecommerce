@@ -1,0 +1,1 @@
+export default function clientes() { return <div>app/(admin)/admin/clientes</div>; }

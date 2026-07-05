@@ -1,0 +1,1 @@
+export default function garantias() { return <div>app/(admin)/admin/garantias</div>; }

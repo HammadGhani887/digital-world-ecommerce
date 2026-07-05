@@ -1,0 +1,1 @@
+export default function presupuestos() { return <div>app/(admin)/admin/presupuestos</div>; }

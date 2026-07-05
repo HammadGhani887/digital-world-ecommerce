@@ -1,0 +1,1 @@
+export default function configuracion() { return <div>app/(admin)/admin/configuracion</div>; }

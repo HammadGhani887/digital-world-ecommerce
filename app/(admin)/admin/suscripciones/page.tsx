@@ -1,0 +1,1 @@
+export default function suscripciones() { return <div>app/(admin)/admin/suscripciones</div>; }

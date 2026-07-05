@@ -1,0 +1,1 @@
+export default function tickets() { return <div>app/(admin)/admin/tickets</div>; }

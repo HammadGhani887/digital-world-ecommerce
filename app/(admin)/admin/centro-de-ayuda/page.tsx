@@ -1,0 +1,1 @@
+export default function centrodeayuda() { return <div>app/(admin)/admin/centro-de-ayuda</div>; }

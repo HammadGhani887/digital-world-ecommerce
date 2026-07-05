@@ -1,0 +1,1 @@
+export default function blog() { return <div>app/(admin)/admin/blog</div>; }

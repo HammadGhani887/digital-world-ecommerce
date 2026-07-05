@@ -1,0 +1,1 @@
+export default function citas() { return <div>app/(admin)/admin/citas</div>; }

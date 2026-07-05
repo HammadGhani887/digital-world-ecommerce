@@ -1,0 +1,1 @@
+export default function productos() { return <div>app/(admin)/admin/productos</div>; }

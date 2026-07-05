@@ -1,0 +1,1 @@
+export default function promociones() { return <div>app/(admin)/admin/promociones</div>; }

@@ -1,0 +1,1 @@
+export default function auditoria() { return <div>app/(admin)/admin/auditoria</div>; }

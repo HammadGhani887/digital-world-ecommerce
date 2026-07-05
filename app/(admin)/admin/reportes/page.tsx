@@ -1,0 +1,1 @@
+export default function reportes() { return <div>app/(admin)/admin/reportes</div>; }

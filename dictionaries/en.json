@@ -1,0 +1,197 @@
+{
+  "navigation": {
+    "catalog": "Catalog",
+    "hardware": "Hardware",
+    "software": "Software",
+    "support": "Support",
+    "contact": "Contact",
+    "about_us": "About Us",
+    "my_account": "My Account",
+    "request_quote": "Request Quote"
+  },
+  "search": {
+    "placeholder": "Search products...",
+    "title": "Search Results",
+    "home": "Home",
+    "searching": "Searching...",
+    "found_prefix": "We found ",
+    "found_suffix": " products matching your search.",
+    "showing": "Showing",
+    "products": "products",
+    "no_results": "No results found",
+    "try_other": "Try searching with other terms like \"Printer\", \"Drawer\", \"Software\"..."
+  },
+  "cart": {
+    "title": "Your Cart",
+    "empty_title": "Your cart is empty",
+    "empty_desc": "Not sure what to choose? Explore our product catalog.",
+    "view_catalog": "View Catalog",
+    "product": "Product",
+    "price": "Price",
+    "quantity": "Quantity",
+    "subtotal": "Subtotal",
+    "remove": "Remove",
+    "summary": "Order Summary",
+    "base_subtotal": "Base subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "vat": "VAT (21%)",
+    "total": "Total",
+    "vat_included": "VAT included",
+    "proceed_checkout": "Proceed to checkout \u2192",
+    "continue_shopping": "Continue shopping",
+    "secure_payment": "100% Secure Payment"
+  },
+  "checkout": {
+    "title": "Checkout",
+    "steps": {
+      "contact": "Contact",
+      "address": "Address",
+      "shipping": "Shipping",
+      "payment": "Payment",
+      "confirm": "Confirm"
+    },
+    "contact": {
+      "title": "Contact Info (Guest)",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "continue": "Continue to Address",
+      "login_title": "Already have an account?",
+      "login_desc": "Log in to use your saved addresses and speed up the checkout process.",
+      "password": "Password",
+      "login_btn": "Log In"
+    },
+    "address": {
+      "title": "Shipping & Billing Address",
+      "back": "Back",
+      "first_name": "First Name",
+      "last_name": "Last Name",
+      "full_address": "Full Address",
+      "street_placeholder": "Street, number, apartment...",
+      "postal_code": "Postal Code",
+      "city": "City",
+      "state": "State / Province",
+      "select_state": "Select state",
+      "business_invoice": "I need a business invoice",
+      "company_name": "Company Name",
+      "vat_number": "VAT Number / EIN",
+      "continue": "Continue to Shipping"
+    },
+    "delivery": {
+      "title": "Delivery Method",
+      "back": "Back",
+      "shipping_to": "Shipping to",
+      "standard": "Standard Shipping (24/48h)",
+      "standard_desc": "Delivery in 1-2 business days.",
+      "express": "Express Shipping (Before 10AM)",
+      "express_desc": "Guaranteed delivery before 10:00 AM the next business day.",
+      "pickup": "Local Pickup (Madrid)",
+      "pickup_desc": "Pick up your order at our warehouse in less than 2 hours.",
+      "free": "Free",
+      "continue": "Continue to Payment"
+    },
+    "payment": {
+      "title": "Payment Method",
+      "back": "Back",
+      "card": "Credit / Debit Card",
+      "card_number": "Card number",
+      "bizum": "Bizum",
+      "bizum_desc": "Scan the QR with your banking app or enter your phone number in the next step.",
+      "sequra": "Pay in installments (Sequra)",
+      "sequra_desc": "Split your payment in 3, 6, or 12 months with no paperwork. You only need your ID and phone.",
+      "months": "months",
+      "transfer": "Bank Transfer",
+      "transfer_desc": "Upon order confirmation, we will provide you with the IBAN to make the deposit. Your order will be processed once we receive the funds (1-2 business days).",
+      "continue": "Review Order"
+    },
+    "confirm": {
+      "title": "Review & Confirm",
+      "back": "Back",
+      "contact_info": "Contact Info",
+      "shipping_address": "Shipping Address",
+      "shipping_payment": "Shipping & Payment",
+      "edit": "Edit",
+      "vat_number": "VAT Number",
+      "shipping": "Shipping",
+      "payment": "Payment",
+      "items": "Items in your order",
+      "qty": "Qty",
+      "base_subtotal": "Base subtotal",
+      "shipping_cost": "Shipping",
+      "vat": "VAT (21%)",
+      "total_pay": "Total to Pay",
+      "vat_included": "VAT and shipping included",
+      "confirm_btn": "Confirm & Pay",
+      "terms_agree": "By confirming, you agree to our ",
+      "terms_sale": "Terms of Sale"
+    }
+  },
+  "order": {
+    "confirmation": {
+      "title": "Order Confirmed!",
+      "thank_you": "Thank you for your purchase. Your order ",
+      "processed": " has been successfully processed. We have sent you an email with the order details and your invoice.",
+      "what_next": "What happens next?",
+      "next_1": "You will receive an email with the confirmation.",
+      "next_2": "Our team will prepare your order.",
+      "next_3": "You will receive a tracking link when the order leaves our warehouse.",
+      "view_orders": "View My Orders",
+      "continue_shopping": "Continue Shopping"
+    }
+  },
+
+  "product": {
+    "home": "Home",
+    "sku": "SKU:",
+    "in_stock": "In Stock",
+    "price_without_vat": "Price without VAT",
+    "vat_21": "VAT (21%)",
+    "feature": "Feature",
+    "brand": "Brand",
+    "free_shipping": "Free shipping in Peninsula (24/48h)",
+    "warranty": "3 years on-site warranty"
+  },
+  "category": {
+    "home": "Home",
+    "equipment_for": "Equipment for ",
+    "desc_prefix": "Find the best devices and accessories from the ",
+    "desc_suffix": " category. Robust and high-performance equipment designed specifically for your business.",
+    "filters": "Filters",
+    "clear": "Clear",
+    "brand": "Brand",
+    "price_range": "Price Range",
+    "min": "Min",
+    "max": "Max",
+    "showing": "Showing",
+    "products": "products",
+    "sort_by": "Sort by:",
+    "sort_relevance": "Relevance",
+    "sort_price_asc": "Price: Low to High",
+    "sort_price_desc": "Price: High to Low",
+    "no_products": "No products found in this category.",
+    "browse_sub": "Browse our selection of ",
+    "in_category": " in the ",
+    "category_suffix": " category.",
+    "no_sub_products": "No products found in this sub-category."
+  },
+  "info_page": {
+    "last_updated": "Last updated:"
+  },
+  "footer": {
+    "desc": "Advanced technological solutions for your business.",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms and Conditions",
+    "cookies": "Cookie Policy",
+    "support": "Support",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "rights": "All rights reserved."
+  },
+  "home": {
+    "hero_title": "Professional POS Solutions for your business",
+    "hero_desc": "Robust hardware, intuitive software, and expert support for hospitality and retail in Spain. Improve your efficiency today.",
+    "view_catalog": "View Catalog",
+    "contact_sales": "Contact Sales"
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "navigation": {
+    "catalog": "Catálogo",
+    "hardware": "Hardware",
+    "software": "Software",
+    "support": "Soporte",
+    "contact": "Contacto",
+    "about_us": "Nosotros",
+    "my_account": "Mi Cuenta",
+    "request_quote": "Presupuesto"
+  },
+  "search": {
+    "placeholder": "Buscar productos...",
+    "title": "Resultados de Búsqueda",
+    "home": "Inicio",
+    "searching": "Buscando...",
+    "found_prefix": "Hemos encontrado ",
+    "found_suffix": " productos que coinciden con tu búsqueda.",
+    "showing": "Mostrando",
+    "products": "productos",
+    "no_results": "No se encontraron resultados",
+    "try_other": "Intenta buscar con otros términos como \"Impresora\", \"Cajón\", \"Software\"..."
+  },
+  "cart": {
+    "title": "Tu Carrito",
+    "empty_title": "Tu carrito está vacío",
+    "empty_desc": "¿No estás seguro de qué elegir? Explora nuestro catálogo de productos.",
+    "view_catalog": "Ver Catálogo",
+    "product": "Producto",
+    "price": "Precio",
+    "quantity": "Cantidad",
+    "subtotal": "Subtotal",
+    "remove": "Eliminar",
+    "summary": "Resumen del Pedido",
+    "base_subtotal": "Subtotal base",
+    "shipping": "Envío",
+    "free": "Gratis",
+    "vat": "IVA (21%)",
+    "total": "Total",
+    "vat_included": "IVA incluido",
+    "proceed_checkout": "Proceder al pago \u2192",
+    "continue_shopping": "Continuar comprando",
+    "secure_payment": "Pago 100% Seguro"
+  },
+  "checkout": {
+    "title": "Finalizar Compra",
+    "steps": {
+      "contact": "Contacto",
+      "address": "Dirección",
+      "shipping": "Envío",
+      "payment": "Pago",
+      "confirm": "Confirmar"
+    },
+    "contact": {
+      "title": "Info de Contacto (Invitado)",
+      "email": "Correo Electrónico",
+      "phone": "Teléfono",
+      "continue": "Continuar a Dirección",
+      "login_title": "¿Ya tienes una cuenta?",
+      "login_desc": "Inicia sesión para usar tus direcciones guardadas y acelerar el proceso.",
+      "password": "Contraseña",
+      "login_btn": "Iniciar Sesión"
+    },
+    "address": {
+      "title": "Dirección de Envío y Facturación",
+      "back": "Volver",
+      "first_name": "Nombre",
+      "last_name": "Apellidos",
+      "full_address": "Dirección Completa",
+      "street_placeholder": "Calle, número, piso...",
+      "postal_code": "Código Postal",
+      "city": "Ciudad",
+      "state": "Provincia / Estado",
+      "select_state": "Seleccionar provincia",
+      "business_invoice": "Necesito factura de empresa",
+      "company_name": "Nombre de la Empresa",
+      "vat_number": "CIF / NIF / NIE",
+      "continue": "Continuar a Envío"
+    },
+    "delivery": {
+      "title": "Método de Envío",
+      "back": "Volver",
+      "shipping_to": "Enviando a",
+      "standard": "Envío Estándar (24/48h)",
+      "standard_desc": "Entrega en 1-2 días laborables.",
+      "express": "Envío Exprés (Antes 10AM)",
+      "express_desc": "Entrega garantizada antes de las 10:00 AM del siguiente día laborable.",
+      "pickup": "Recogida Local (Madrid)",
+      "pickup_desc": "Recoge tu pedido en nuestro almacén en menos de 2 horas.",
+      "free": "Gratis",
+      "continue": "Continuar a Pago"
+    },
+    "payment": {
+      "title": "Método de Pago",
+      "back": "Volver",
+      "card": "Tarjeta de Crédito / Débito",
+      "card_number": "Número de tarjeta",
+      "bizum": "Bizum",
+      "bizum_desc": "Escanea el QR con la app de tu banco o introduce tu móvil en el siguiente paso.",
+      "sequra": "Pago a plazos (Sequra)",
+      "sequra_desc": "Fracciona tu pago en 3, 6 o 12 meses sin papeleos. Solo necesitas tu DNI y móvil.",
+      "months": "meses",
+      "transfer": "Transferencia Bancaria",
+      "transfer_desc": "Al confirmar el pedido te facilitaremos el IBAN para realizar el ingreso. Tu pedido se procesará al recibir los fondos (1-2 días hábiles).",
+      "continue": "Revisar Pedido"
+    },
+    "confirm": {
+      "title": "Revisar y Confirmar",
+      "back": "Volver",
+      "contact_info": "Info de Contacto",
+      "shipping_address": "Dirección de Envío",
+      "shipping_payment": "Envío y Pago",
+      "edit": "Editar",
+      "vat_number": "NIF/CIF",
+      "shipping": "Envío",
+      "payment": "Pago",
+      "items": "Artículos en tu pedido",
+      "qty": "Cant",
+      "base_subtotal": "Subtotal base",
+      "shipping_cost": "Envío",
+      "vat": "IVA (21%)",
+      "total_pay": "Total a Pagar",
+      "vat_included": "IVA y envío incluidos",
+      "confirm_btn": "Confirmar y Pagar",
+      "terms_agree": "Al confirmar, aceptas nuestras ",
+      "terms_sale": "Condiciones de Venta"
+    }
+  },
+  "order": {
+    "confirmation": {
+      "title": "¡Pedido Confirmado!",
+      "thank_you": "Gracias por tu compra. Tu pedido ",
+      "processed": " ha sido procesado correctamente. Te hemos enviado un email con los detalles y tu factura.",
+      "what_next": "¿Qué pasa ahora?",
+      "next_1": "Recibirás un email de confirmación.",
+      "next_2": "Nuestro equipo preparará tu pedido.",
+      "next_3": "Recibirás un enlace de seguimiento cuando salga de nuestro almacén.",
+      "view_orders": "Ver mis pedidos",
+      "continue_shopping": "Seguir Comprando"
+    }
+  },
+
+  "product": {
+    "home": "Inicio",
+    "sku": "SKU:",
+    "in_stock": "En Stock",
+    "price_without_vat": "Precio sin IVA",
+    "vat_21": "IVA (21%)",
+    "feature": "Característica",
+    "brand": "Marca",
+    "free_shipping": "Envío gratis en Península (24/48h)",
+    "warranty": "3 años de garantía in-situ"
+  },
+  "category": {
+    "home": "Inicio",
+    "equipment_for": "Equipos para ",
+    "desc_prefix": "Encuentra los mejores dispositivos y accesorios de la categoría ",
+    "desc_suffix": ". Equipos robustos y de alto rendimiento diseñados específicamente para tu negocio.",
+    "filters": "Filtros",
+    "clear": "Limpiar",
+    "brand": "Marca",
+    "price_range": "Rango de Precio",
+    "min": "Min",
+    "max": "Max",
+    "showing": "Mostrando",
+    "products": "productos",
+    "sort_by": "Ordenar por:",
+    "sort_relevance": "Relevancia",
+    "sort_price_asc": "Precio: Menor a Mayor",
+    "sort_price_desc": "Precio: Mayor a Menor",
+    "no_products": "No se encontraron productos en esta categoría.",
+    "browse_sub": "Explora nuestra selección de ",
+    "in_category": " en la categoría ",
+    "category_suffix": ".",
+    "no_sub_products": "No se encontraron productos en esta subcategoría."
+  },
+  "info_page": {
+    "last_updated": "Última actualización:"
+  },
+  "footer": {
+    "desc": "Soluciones tecnológicas avanzadas para tu negocio.",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos y Condiciones",
+    "cookies": "Política de Cookies",
+    "support": "Soporte",
+    "contact": "Contacto",
+    "faq": "FAQ",
+    "rights": "Todos los derechos reservados."
+  },
+  "home": {
+    "hero_title": "Soluciones TPV profesionales para tu negocio",
+    "hero_desc": "Equipos robustos, software intuitivo y soporte experto para hostelería y retail en España. Mejora tu eficiencia hoy mismo.",
+    "view_catalog": "Ver Catálogo",
+    "contact_sales": "Contactar Ventas"
+  }
+}

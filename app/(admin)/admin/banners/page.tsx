@@ -1,0 +1,1 @@
+export default function banners() { return <div>app/(admin)/admin/banners</div>; }
