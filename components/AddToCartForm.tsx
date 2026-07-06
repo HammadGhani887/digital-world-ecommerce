@@ -26,25 +26,27 @@ export default function AddToCartForm({ product }: { product: Product }) {
   };
 
   return (
-    <div className="flex gap-4 items-end mb-8">
-      <div className="flex flex-col gap-1 w-24">
-        <label className="text-sm text-gray-500 font-medium" htmlFor="quantity">Quantity</label>
-        <input 
-          id="quantity" 
-          type="number" 
-          min="1" 
-          value={quantity}
-          onChange={(e) => setQuantity(Math.max(1, parseInt(e.target.value) || 1))}
-          className="h-12 w-full border border-gray-300 rounded focus:border-secondary focus:ring-1 focus:ring-secondary text-center font-bold text-gray-800 bg-white" 
-        />
+    <div className="flex flex-col gap-4 mb-4">
+      <div className="flex gap-4 items-end">
+        <div className="flex flex-col gap-1 w-24">
+          <label className="text-xs text-on-surface-variant font-bold uppercase tracking-wide" htmlFor="quantity">Cantidad</label>
+          <input 
+            id="quantity" 
+            type="number" 
+            min="1" 
+            value={quantity}
+            onChange={(e) => setQuantity(Math.max(1, parseInt(e.target.value) || 1))}
+            className="h-12 w-full border border-outline-variant/30 rounded-xl focus:border-[#0EA5E9] focus:ring-1 focus:ring-[#0EA5E9] text-center font-bold text-[#0F172A] bg-white shadow-sm" 
+          />
+        </div>
+        <button 
+          onClick={handleAddToCart}
+          className="flex-grow h-12 bg-[#F59E0B] hover:bg-[#F59E0B]/90 text-white font-bold text-lg rounded-xl shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2"
+        >
+          <span className="material-symbols-outlined text-[20px]">shopping_cart</span>
+          Añadir al Carrito
+        </button>
       </div>
-      <Button 
-        onClick={handleAddToCart}
-        variant="secondary"
-        className="flex-grow h-12 text-lg"
-      >
-        Add to Cart
-      </Button>
     </div>
   );
 }

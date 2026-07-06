@@ -8,78 +8,89 @@ export default function Footer() {
 
   return (
     <>
-    <footer className="w-full bg-surface-container-highest text-on-surface border-t border-outline-variant py-12 px-4 md:px-12 mt-auto">
-      <div className="max-w-[1280px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 mb-12">
-        {/* Brand & Desc */}
-        <div className="col-span-1 lg:col-span-1 flex flex-col gap-4">
-          <Link href="/" className="text-[24px] leading-[32px] font-bold text-primary flex items-center gap-2">
-            <span className="material-symbols-outlined text-secondary" style={{ fontVariationSettings: "'FILL' 1" }}>point_of_sale</span>
-            TPV Soluciones
-          </Link>
-          <p className="text-[14px] text-on-surface-variant">
-            {dict.footer?.desc || "Tu partner tecnológico para el punto de venta en España. Más de 14 años de experiencia."}
-          </p>
-          <div className="flex gap-2 mt-2 opacity-70">
-             <span className="material-symbols-outlined text-[32px]">credit_card</span>
-             <span className="material-symbols-outlined text-[32px]">account_balance</span>
-             <span className="material-symbols-outlined text-[32px]">payments</span>
+      <footer className="bg-[#F8FAFC] pt-16 pb-8 border-t border-outline-variant/30 mt-auto text-[#334155]">
+        <div className="container mx-auto px-4 lg:px-8 max-w-[1280px]">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+            
+            {/* Newsletter */}
+            <div>
+              <Link className="inline-block mb-6 flex items-center gap-3" href="/">
+                {/* DW Icon */}
+                <div className="flex items-center font-black text-[34px] md:text-[38px] leading-none">
+                  <span className="text-[#0F172A]">D</span>
+                  <span className="text-[#0EA5E9]">W</span>
+                </div>
+                {/* Text Logo */}
+                <div className="flex flex-col justify-center mt-1">
+                  <div className="text-[18px] md:text-[22px] font-black tracking-tight leading-none flex items-center gap-1.5">
+                    <span className="text-[#0F172A]">DIGITAL</span>
+                    <span className="text-[#0EA5E9]">WORLD</span>
+                  </div>
+                  <div className="text-[7px] md:text-[9px] tracking-[0.25em] text-on-surface-variant font-bold mt-1 uppercase">
+                    Soluciones TPV
+                  </div>
+                </div>
+              </Link>
+              <h3 className="font-bold text-[#0F172A] mb-2 uppercase text-[16px]">CONSIGUE 10€ DE DESCUENTO</h3>
+              <p className="text-sm text-on-surface-variant mb-4">¡Suscríbete a nuestra newsletter!</p>
+              <div className="relative max-w-sm">
+                <input 
+                  className="w-full border border-outline-variant/50 rounded-lg py-2 pl-3 pr-10 focus:border-[#0F172A] focus:ring-0 text-sm bg-white" 
+                  placeholder="Tu correo electrónico" 
+                  type="email"
+                />
+                <button className="absolute right-2 top-1/2 -translate-y-1/2 text-on-surface-variant hover:text-[#0F172A] bg-surface-container rounded-full w-7 h-7 flex items-center justify-center transition-colors">
+                  <span className="material-symbols-outlined text-[16px]" translate="no">chevron_right</span>
+                </button>
+              </div>
+            </div>
+
+            {/* Links Column 1 */}
+            <div>
+              <ul className="space-y-3 text-sm text-on-surface-variant">
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/legal-notice">Aviso Legal</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/privacy-policy">Política de Privacidad</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/return-policy">Política de devoluciones</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/terms-of-service">Términos del servicio</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/shipping">Política de garantía y envío</Link></li>
+              </ul>
+            </div>
+
+            {/* Links Column 2 */}
+            <div>
+              <ul className="space-y-3 text-sm text-on-surface-variant">
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/">Inicio</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/quienes-somos">Sobre Nosotros</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/servicio-tecnico">Servicio técnico</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/contacto">Contacto</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/faq">FAQ</Link></li>
+                <li><Link className="hover:text-[#F59E0B] transition-colors" href="/blog">BLOG</Link></li>
+              </ul>
+            </div>
+
+            {/* Contact Info */}
+            <div>
+              <ul className="space-y-4 text-sm text-on-surface-variant">
+                <li className="font-medium text-[#0F172A] text-[16px]">675 89 94 88</li>
+                <li><a className="hover:text-[#F59E0B] transition-colors" href="mailto:info@inforkraft.es">info@inforkraft.es</a></li>
+                <li className="leading-relaxed opacity-80">Si tienes alguna duda, no dudes en ponerte en contacto con nosotros.</li>
+              </ul>
+            </div>
+          </div>
+
+          {/* Footer Bottom */}
+          <div className="flex flex-col md:flex-row justify-between md:justify-end items-center pt-8 border-t border-outline-variant/30">
+            {/* Payment Methods */}
+            <div className="flex space-x-2">
+              <div className="w-10 h-6 bg-blue-800 rounded flex items-center justify-center text-white text-[10px] font-bold shadow-sm">AMEX</div>
+              <div className="w-10 h-6 bg-blue-400 rounded flex items-center justify-center text-white text-[10px] font-bold shadow-sm">PAY</div>
+              <div className="w-10 h-6 bg-gray-200 rounded flex items-center justify-center text-gray-800 text-[10px] font-bold shadow-sm border border-outline-variant/20">G Pay</div>
+              <div className="w-10 h-6 bg-red-600 rounded flex items-center justify-center text-white text-[10px] font-bold shadow-sm">MC</div>
+              <div className="w-10 h-6 bg-blue-900 rounded flex items-center justify-center text-white text-[10px] font-bold shadow-sm">VISA</div>
+            </div>
           </div>
         </div>
-        
-        {/* Company */}
-        <div className="col-span-1 flex flex-col gap-3">
-          <h4 className="text-[16px] font-bold text-on-surface mb-2">Empresa</h4>
-          <Link href="/quienes-somos" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Sobre Nosotros</Link>
-          <Link href="/blog" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Blog & Noticias</Link>
-          <Link href="/contacto" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Contacto</Link>
-          <Link href="/distribuidores" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors font-bold mt-2">Portal Distribuidores B2B</Link>
-        </div>
-
-        {/* Tools & Services */}
-        <div className="col-span-1 flex flex-col gap-3">
-          <h4 className="text-[16px] font-bold text-on-surface mb-2">Herramientas</h4>
-          <Link href="/configurator" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Configurador Smart POS</Link>
-          <Link href="/compare" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Comparador de Productos</Link>
-          <Link href="/request-quote" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Solicitar Presupuesto</Link>
-          <Link href="/book-appointment" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Reservar Técnico</Link>
-          <Link href="/plans" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Planes de Suscripción</Link>
-        </div>
-        
-        {/* Support & Policies */}
-        <div className="col-span-1 flex flex-col gap-3">
-          <h4 className="text-[16px] font-bold text-on-surface mb-2">Ayuda y Soporte</h4>
-          <Link href="/support" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Centro de Soporte</Link>
-          <Link href="/faq" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Preguntas Frecuentes</Link>
-          <Link href="/shipping" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Envíos y Entregas</Link>
-          <Link href="/return-policy" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Política de Devoluciones</Link>
-          <Link href="/payment-methods" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Métodos de Pago</Link>
-          <Link href="/financing" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Financiación (Sequra)</Link>
-        </div>
-        
-        {/* Compliance & Legal */}
-        <div className="col-span-1 flex flex-col gap-3">
-          <h4 className="text-[16px] font-bold text-on-surface mb-2">Legal y Normativa</h4>
-          <Link href="/verifactu" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors font-bold text-blue-700 dark:text-blue-400">VeriFactu 2026</Link>
-          <Link href="/ticketbai" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors font-bold text-green-700 dark:text-green-400">TicketBAI</Link>
-          <Link href="/legal-notice" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors mt-2">Aviso Legal</Link>
-          <Link href="/privacy-policy" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Política de Privacidad</Link>
-          <Link href="/cookie-policy" className="text-[14px] text-on-surface-variant hover:text-secondary transition-colors">Política de Cookies</Link>
-        </div>
-      </div>
-      
-      <div className="max-w-[1280px] mx-auto border-t border-outline-variant pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
-        <p className="text-[12px] font-medium text-on-surface-variant text-center md:text-left">
-          © {new Date().getFullYear()} TPV Soluciones S.L. {dict.footer?.rights || "Todos los derechos reservados. IVA incluido en todos los precios."}
-        </p>
-      </div>
-    </footer>
-    
-    {/* Persistent WhatsApp FAB */}
-    <Link href="#" aria-label="Contactar por WhatsApp" className="fixed bottom-[32px] right-[32px] w-[56px] h-[56px] bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-[0px_4px_16px_rgba(37,211,102,0.4)] hover:scale-110 transition-transform duration-300 z-50">
-      <svg className="w-[32px] h-[32px]" fill="currentColor" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
-        <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.49.652.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"></path>
-      </svg>
-    </Link>
+      </footer>
     </>
   );
 }

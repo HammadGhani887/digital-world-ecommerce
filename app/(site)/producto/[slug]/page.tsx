@@ -26,106 +26,158 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
   }
 
   return (
-    <div className="flex-grow w-full max-w-max-width mx-auto px-margin-mobile md:px-margin-desktop py-lg">
-      {/* Breadcrumbs */}
-      <div className="text-label-sm font-label-sm text-on-surface-variant mb-md flex items-center gap-xs">
-        <Link href="/" className="hover:text-secondary transition-colors">{dict.product.home || "Inicio"}</Link>
-        <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-        <Link href={`/category/${product.categorySlug}`} className="hover:text-secondary transition-colors capitalize">{product.categorySlug}</Link>
-        <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-        <span className="text-on-background font-medium capitalize">{product.name}</span>
-      </div>
-      
-      <div className="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+    <div className="flex-grow w-full bg-[#F8FAFC]">
+      <div className="container mx-auto px-4 lg:px-8 py-8 max-w-[1280px]">
         
-        {/* Product Gallery (Left Column) */}
-        <div className="md:col-span-7 flex flex-col gap-sm">
-          {/* Main Image */}
-          <div className="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden w-full aspect-square md:aspect-[4/3] flex items-center justify-center p-md">
-            <img 
-              src={product.imageUrl || "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800"} 
-              alt={product.name} 
-              className="w-full h-full object-contain mix-blend-multiply" 
-            />
-          </div>
-          {/* Thumbnails */}
-          <div className="grid grid-cols-4 gap-sm">
-            {[1,2,3,4].map((i) => (
-              <button key={i} className="bg-surface-container-lowest border border-outline-variant hover:border-secondary transition-colors rounded-lg overflow-hidden aspect-square p-xs flex items-center justify-center cursor-pointer">
-                <img src={product.imageUrl} alt="thumbnail" className="w-full h-full object-cover mix-blend-multiply opacity-80 hover:opacity-100 transition-opacity" />
-              </button>
-            ))}
-          </div>
+        {/* Breadcrumbs */}
+        <div className="text-sm font-medium text-on-surface-variant mb-6 flex items-center gap-2">
+          <Link href="/" className="hover:text-[#0EA5E9] transition-colors">{dict.product.home || "Inicio"}</Link>
+          <span className="material-symbols-outlined text-[16px]">chevron_right</span>
+          <Link href={`/category/${product.categorySlug}`} className="hover:text-[#0EA5E9] transition-colors capitalize">{product.categorySlug}</Link>
+          <span className="material-symbols-outlined text-[16px]">chevron_right</span>
+          <span className="text-[#0F172A]">{product.name}</span>
         </div>
         
-        {/* Product Info & Action (Right Column) */}
-        <div className="md:col-span-5 flex flex-col pt-sm md:pt-0">
-          {/* Title & SKU */}
-          <h1 className="text-headline-lg-mobile md:text-headline-lg font-headline-lg-mobile md:font-headline-lg text-on-background mb-xs">{product.name}</h1>
-          <div className="flex items-center gap-sm mb-md">
-            <span className="text-label-sm font-label-sm text-on-surface-variant">{dict.product.sku} {product.id.toUpperCase()}</span>
-            <span className="flex items-center gap-base text-label-sm font-label-sm text-[#16a34a] bg-[#dcfce7] px-2 py-1 rounded-full">
-              <span className="material-symbols-outlined text-[16px]">check_circle</span>
-              {dict.product.in_stock || "En Stock"}
-            </span>
-          </div>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           
-          {/* Price */}
-          <div className="mb-lg border-b border-outline-variant pb-md">
-            <div className="text-price-lg font-price-lg text-primary">{product.totalPrice.toFixed(2)} €</div>
-            <div className="text-caption font-caption text-on-surface-variant">IVA incluido</div>
-          </div>
-          
-          {/* Description */}
-          <div className="mb-lg">
-            <p className="text-body-md font-body-md text-on-surface-variant mb-md">
-              {product.description}
-            </p>
+          {/* Product Gallery (Left Column) */}
+          <div className="lg:col-span-7 flex flex-col gap-4">
+            {/* Main Image Card */}
+            <div className="bg-white border border-outline-variant/20 rounded-2xl overflow-hidden w-full aspect-square md:aspect-[4/3] flex items-center justify-center p-8 shadow-sm">
+              <img 
+                src={product.imageUrl || "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80&w=800"} 
+                alt={product.name} 
+                className="w-full h-full object-contain mix-blend-multiply" 
+              />
+            </div>
             
-            {/* Specs Table */}
-            <div className="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden">
-              <table className="w-full text-left text-body-md font-body-md">
+            {/* Thumbnails */}
+            <div className="grid grid-cols-4 gap-4">
+              {[1, 2, 3, 4].map((i) => (
+                <button key={i} className="bg-white border border-outline-variant/20 hover:border-[#0EA5E9] hover:shadow-md transition-all rounded-xl overflow-hidden aspect-square p-2 flex items-center justify-center cursor-pointer">
+                  <img src={product.imageUrl} alt="thumbnail" className="w-full h-full object-cover mix-blend-multiply opacity-70 hover:opacity-100 transition-opacity" />
+                </button>
+              ))}
+            </div>
+
+            {/* Description & Specs below image on desktop */}
+            <div className="mt-8 bg-white rounded-2xl p-8 border border-outline-variant/10 shadow-sm">
+              <h2 className="text-xl font-bold text-[#0F172A] mb-4 border-b border-outline-variant/30 pb-2">Descripción del Producto</h2>
+              <p className="text-base text-on-surface-variant leading-relaxed mb-8">
+                {product.description}
+              </p>
+              
+              <h2 className="text-xl font-bold text-[#0F172A] mb-4 border-b border-outline-variant/30 pb-2">Especificaciones Técnicas</h2>
+              <table className="w-full text-left text-sm">
                 <tbody>
                   {product.features.map((feature: string, idx: number) => (
-                    <tr key={idx} className="border-b border-outline-variant last:border-0">
-                      <th className="py-sm px-md font-medium text-on-background w-1/3 bg-surface-container-low">{dict.product.feature} {idx + 1}</th>
-                      <td className="py-sm px-md text-on-surface-variant">{feature}</td>
+                    <tr key={idx} className="border-b border-outline-variant/20 last:border-0 hover:bg-[#F8FAFC] transition-colors">
+                      <td className="py-3 px-4 font-medium text-[#0F172A] w-1/3 bg-gray-50/50 rounded-l-lg">{dict.product.feature} {idx + 1}</td>
+                      <td className="py-3 px-4 text-on-surface-variant flex items-center gap-2">
+                        <span className="material-symbols-outlined text-[18px] text-[#F59E0B]">check_circle</span>
+                        {feature}
+                      </td>
                     </tr>
                   ))}
-                  <tr className="border-b border-outline-variant last:border-0">
-                    <th className="py-sm px-md font-medium text-on-background bg-surface-container-low">{dict.product.brand}</th>
-                    <td className="py-sm px-md text-on-surface-variant">{product.brand}</td>
+                  <tr className="border-b border-outline-variant/20 last:border-0 hover:bg-[#F8FAFC] transition-colors">
+                    <td className="py-3 px-4 font-medium text-[#0F172A] bg-gray-50/50 rounded-l-lg">{dict.product.brand}</td>
+                    <td className="py-3 px-4 text-on-surface-variant flex items-center gap-2">
+                      <span className="material-symbols-outlined text-[18px] text-[#F59E0B]">stars</span>
+                      {product.brand}
+                    </td>
                   </tr>
                 </tbody>
               </table>
             </div>
           </div>
           
-          {/* Purchase Actions */}
-          <AddToCartForm product={product} />
-          
-          {/* Trust Badges */}
-          <div className="bg-surface-container-low rounded-lg p-md flex flex-col gap-sm border border-outline-variant mt-sm">
-            <div className="flex items-center gap-sm text-label-sm font-label-sm text-on-background">
-              <span className="material-symbols-outlined text-primary">local_shipping</span>
-              <span>{dict.product.free_shipping || "Envío gratuito en Península (24/48h)"}</span>
-            </div>
-            <div className="flex items-center gap-sm text-label-sm font-label-sm text-on-background">
-              <span className="material-symbols-outlined text-primary">verified_user</span>
-              <span>{dict.product.warranty || "3 años de garantía in-situ"}</span>
-            </div>
-            <div className="flex items-center gap-sm text-label-sm font-label-sm text-on-background">
-              <span className="material-symbols-outlined text-primary">support_agent</span>
-              <span>Soporte técnico telefónico incluido</span>
-            </div>
-            <div className="mt-xs pt-sm border-t border-outline-variant flex items-center gap-sm opacity-60 grayscale">
-              <span className="material-symbols-outlined text-[28px]">credit_card</span>
-              <span className="material-symbols-outlined text-[28px]">account_balance</span>
-              <span className="text-caption font-caption font-bold">BIZUM</span>
+          {/* Product Info & Action (Right Column - Sticky) */}
+          <div className="lg:col-span-5 flex flex-col lg:sticky lg:top-28">
+            <div className="bg-white rounded-3xl p-6 md:p-8 shadow-lg border border-outline-variant/10 flex flex-col">
+              
+              {/* Brand & Stock */}
+              <div className="flex items-center justify-between mb-2">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#0EA5E9]">{product.brand}</span>
+                <span className="flex items-center gap-1 text-xs font-bold text-[#10B981] bg-[#10B981]/10 px-3 py-1 rounded-full">
+                  <span className="material-symbols-outlined text-[14px]">bolt</span>
+                  {dict.product.in_stock || "Stock Disponible 24/48h"}
+                </span>
+              </div>
+              
+              {/* Title */}
+              <h1 className="text-2xl md:text-3xl font-black text-[#0F172A] leading-tight mb-2">{product.name}</h1>
+              
+              {/* Reviews summary */}
+              <div className="flex items-center gap-2 mb-6 text-sm">
+                <div className="flex text-[#F59E0B]">
+                  {[1,2,3,4,5].map(i => <span key={i} className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}} translate="no">star</span>)}
+                </div>
+                <span className="font-medium text-[#0F172A]">5.0</span>
+                <span className="text-on-surface-variant underline cursor-pointer">(24 valoraciones)</span>
+              </div>
+
+              <div className="text-sm font-medium text-on-surface-variant mb-6 pb-6 border-b border-outline-variant/20">
+                {dict.product.sku}: <span className="text-[#0F172A]">{product.id.toUpperCase()}</span>
+              </div>
+              
+              {/* Price */}
+              <div className="mb-8">
+                <div className="flex items-end gap-3">
+                  <div className="text-4xl font-black text-[#0F172A]">{product.totalPrice.toFixed(2)} €</div>
+                  <div className="text-sm font-medium text-on-surface-variant mb-1 line-through">
+                    {(product.totalPrice * 1.25).toFixed(2)} €
+                  </div>
+                </div>
+                <div className="text-xs font-medium text-on-surface-variant mt-1">Impuestos e IVA incluidos. Envío calculado en el carrito.</div>
+              </div>
+              
+              {/* Purchase Actions */}
+              <AddToCartForm product={product} />
+              
+              {/* Trust Badges Premium */}
+              <div className="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-outline-variant/20">
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-full bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0 text-[#0EA5E9]">
+                    <span className="material-symbols-outlined text-[20px]">local_shipping</span>
+                  </div>
+                  <div>
+                    <h4 className="text-xs font-bold text-[#0F172A] mb-0.5">Envío Gratis</h4>
+                    <p className="text-[11px] text-on-surface-variant leading-tight">Envíos 24/48h a península</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3">
+                  <div className="w-10 h-10 rounded-full bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0 text-[#0EA5E9]">
+                    <span className="material-symbols-outlined text-[20px]">verified_user</span>
+                  </div>
+                  <div>
+                    <h4 className="text-xs font-bold text-[#0F172A] mb-0.5">2 Años Garantía</h4>
+                    <p className="text-[11px] text-on-surface-variant leading-tight">Garantía in-situ incluida</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3 mt-2">
+                  <div className="w-10 h-10 rounded-full bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0 text-[#0EA5E9]">
+                    <span className="material-symbols-outlined text-[20px]">support_agent</span>
+                  </div>
+                  <div>
+                    <h4 className="text-xs font-bold text-[#0F172A] mb-0.5">Soporte Técnico</h4>
+                    <p className="text-[11px] text-on-surface-variant leading-tight">Ayuda telefónica VIP</p>
+                  </div>
+                </div>
+                <div className="flex items-start gap-3 mt-2">
+                  <div className="w-10 h-10 rounded-full bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0 text-[#0EA5E9]">
+                    <span className="material-symbols-outlined text-[20px]">lock</span>
+                  </div>
+                  <div>
+                    <h4 className="text-xs font-bold text-[#0F172A] mb-0.5">Pago Seguro</h4>
+                    <p className="text-[11px] text-on-surface-variant leading-tight">Tarjeta, Bizum o Transf.</p>
+                  </div>
+                </div>
+              </div>
+              
             </div>
           </div>
+          
         </div>
-        
       </div>
     </div>
   );
