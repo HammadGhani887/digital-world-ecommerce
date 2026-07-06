@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-primary: #22C55E;
+  --color-primary: #F97316;
   --color-on-primary: #ffffff;
-  --color-primary-container: #16A34A;
+  --color-primary-container: #EA580C;
   --color-on-primary-container: #ffffff;
   --color-primary-fixed: #bbf7d0;
   --color-on-primary-fixed: #14532d;

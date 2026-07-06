@@ -15,7 +15,7 @@ export default function ProductCard({ product }: { product: Product }) {
       <div className="p-sm flex flex-col flex-grow">
         <span className="font-caption text-caption text-[#475569] mb-1 uppercase tracking-wider">{product.brand}</span>
         <Link href={`/product/${product.slug}`}>
-          <h3 className="font-body-md text-body-md font-bold text-[#0F172A] leading-tight mb-2 line-clamp-2 hover:text-[#22C55E] transition-colors">{product.name}</h3>
+          <h3 className="font-body-md text-body-md font-bold text-[#0F172A] leading-tight mb-2 line-clamp-2 hover:text-[#F97316] transition-colors">{product.name}</h3>
         </Link>
         <div className="flex items-center gap-1 mb-auto">
           <div className="flex text-[#F59E0B] text-[14px]">
@@ -32,7 +32,7 @@ export default function ProductCard({ product }: { product: Product }) {
             <span className="font-price-lg text-price-lg text-[#0F172A] font-black">{product.totalPrice.toFixed(2)} €</span>
             <span className="font-caption text-caption text-[#475569]">IVA incluido</span>
           </div>
-          <Link href={`/product/${product.slug}`} className="bg-[#22C55E] text-white rounded h-10 px-4 font-label-sm text-label-sm font-bold hover:bg-[#16A34A] transition-colors flex items-center justify-center gap-2">
+          <Link href={`/product/${product.slug}`} className="bg-[#F97316] text-white rounded h-10 px-4 font-label-sm text-label-sm font-bold hover:bg-[#EA580C] transition-colors flex items-center justify-center gap-2">
             Ver Detalles
           </Link>
         </div>
