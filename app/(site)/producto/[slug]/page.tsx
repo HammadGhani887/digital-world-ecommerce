@@ -31,9 +31,9 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
         
         {/* Breadcrumbs */}
         <div className="text-sm font-medium text-on-surface-variant mb-6 flex items-center gap-2">
-          <Link href="/" className="hover:text-[#0EA5E9] transition-colors">{dict.product.home || "Inicio"}</Link>
+          <Link href="/" className="hover:text-[#22C55E] transition-colors">{dict.product.home || "Inicio"}</Link>
           <span className="material-symbols-outlined text-[16px]">chevron_right</span>
-          <Link href={`/category/${product.categorySlug}`} className="hover:text-[#0EA5E9] transition-colors capitalize">{product.categorySlug}</Link>
+          <Link href={`/category/${product.categorySlug}`} className="hover:text-[#22C55E] transition-colors capitalize">{product.categorySlug}</Link>
           <span className="material-symbols-outlined text-[16px]">chevron_right</span>
           <span className="text-[#0F172A]">{product.name}</span>
         </div>
@@ -54,7 +54,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
             {/* Thumbnails */}
             <div className="grid grid-cols-4 gap-4">
               {[1, 2, 3, 4].map((i) => (
-                <button key={i} className="bg-white border border-outline-variant/20 hover:border-[#0EA5E9] hover:shadow-md transition-all rounded-xl overflow-hidden aspect-square p-2 flex items-center justify-center cursor-pointer">
+                <button key={i} className="bg-white border border-outline-variant/20 hover:border-[#22C55E] hover:shadow-md transition-all rounded-xl overflow-hidden aspect-square p-2 flex items-center justify-center cursor-pointer">
                   <img src={product.imageUrl} alt="thumbnail" className="w-full h-full object-cover mix-blend-multiply opacity-70 hover:opacity-100 transition-opacity" />
                 </button>
               ))}
@@ -97,7 +97,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
               
               {/* Brand & Stock */}
               <div className="flex items-center justify-between mb-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#0EA5E9]">{product.brand}</span>
+                <span className="text-xs font-bold uppercase tracking-wider text-[#22C55E]">{product.brand}</span>
                 <span className="flex items-center gap-1 text-xs font-bold text-[#10B981] bg-[#10B981]/10 px-3 py-1 rounded-full">
                   <span className="material-symbols-outlined text-[14px]">bolt</span>
                   {dict.product.in_stock || "Stock Disponible 24/48h"}
@@ -137,7 +137,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
               {/* Trust Badges Premium */}
               <div className="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-outline-variant/20">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0 text-[#0EA5E9]">
+                  <div className="w-10 h-10 rounded-full bg-[#22C55E]/10 flex items-center justify-center flex-shrink-0 text-[#22C55E]">
                     <span className="material-symbols-outlined text-[20px]">local_shipping</span>
                   </div>
                   <div>
@@ -146,7 +146,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-full bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0 text-[#0EA5E9]">
+                  <div className="w-10 h-10 rounded-full bg-[#22C55E]/10 flex items-center justify-center flex-shrink-0 text-[#22C55E]">
                     <span className="material-symbols-outlined text-[20px]">verified_user</span>
                   </div>
                   <div>
@@ -155,7 +155,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                   </div>
                 </div>
                 <div className="flex items-start gap-3 mt-2">
-                  <div className="w-10 h-10 rounded-full bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0 text-[#0EA5E9]">
+                  <div className="w-10 h-10 rounded-full bg-[#22C55E]/10 flex items-center justify-center flex-shrink-0 text-[#22C55E]">
                     <span className="material-symbols-outlined text-[20px]">support_agent</span>
                   </div>
                   <div>
@@ -164,7 +164,7 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
                   </div>
                 </div>
                 <div className="flex items-start gap-3 mt-2">
-                  <div className="w-10 h-10 rounded-full bg-[#0EA5E9]/10 flex items-center justify-center flex-shrink-0 text-[#0EA5E9]">
+                  <div className="w-10 h-10 rounded-full bg-[#22C55E]/10 flex items-center justify-center flex-shrink-0 text-[#22C55E]">
                     <span className="material-symbols-outlined text-[20px]">lock</span>
                   </div>
                   <div>

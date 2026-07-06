@@ -13,10 +13,10 @@ const SLIDES = [
     newPrice: "699€",
     cta: "VER OFERTA ➔",
     link: "/category/terminales",
-    image: "/images/hero_banner_1.png",
-    badgeClass: "text-[#F59E0B] font-bold text-lg", // Amber
+    image: "/images/hero_pos_premium.png",
+    badgeClass: "text-[#22C55E] font-bold text-lg", // Vibrant Green
     titleClass: "text-white drop-shadow-md", // White title
-    ctaClass: "bg-[#F59E0B] text-white hover:bg-[#D97706]", // Amber CTA
+    ctaClass: "bg-[#22C55E] text-white hover:bg-[#16A34A]", // Green CTA
   },
   {
     id: 2,
@@ -27,10 +27,10 @@ const SLIDES = [
     newPrice: "199€",
     cta: "VER PERIFÉRICOS ➔",
     link: "/category/lectores",
-    image: "/images/hero_banner_2.png",
-    badgeClass: "text-[#0EA5E9] font-bold text-lg drop-shadow-md", // Teal badge
+    image: "/images/hero_accessories_premium.png",
+    badgeClass: "text-[#22C55E] font-bold text-lg drop-shadow-md", // Vibrant Green
     titleClass: "text-white drop-shadow-md", // White title
-    ctaClass: "bg-[#0EA5E9] text-white hover:bg-[#0284C7]", // Teal CTA
+    ctaClass: "bg-[#22C55E] text-white hover:bg-[#16A34A]", // Green CTA
   },
   {
     id: 3,
@@ -42,9 +42,9 @@ const SLIDES = [
     cta: "DESCUBRIR EQUIPOS",
     link: "/category/terminales",
     image: "/images/hero_banner_3.png",
-    badgeClass: "text-[#F59E0B] font-bold text-lg drop-shadow-md", // Amber
+    badgeClass: "text-[#22C55E] font-bold text-lg drop-shadow-md", // Vibrant Green
     titleClass: "text-white drop-shadow-md", // White
-    ctaClass: "bg-white text-[#0F172A] hover:bg-white/90", // White button
+    ctaClass: "bg-white text-[#111827] hover:bg-gray-100", // White button
   }
 ];
 
@@ -64,6 +64,7 @@ export default function HeroSlider() {
   };
 
   return (
+    <>
     <div className="relative w-full rounded-2xl overflow-hidden shadow-lg group h-[500px] md:h-[450px]">
       {/* Slides Container */}
       <div
@@ -82,11 +83,11 @@ export default function HeroSlider() {
               className="absolute inset-0 w-full h-full object-cover"
             />
             {/* Dark overlay for readability */}
-            <div className="absolute inset-0 bg-gradient-to-r from-[#0F172A]/90 via-[#0F172A]/60 to-transparent"></div>
+            <div className="absolute inset-0 bg-gradient-to-r from-[#111827]/90 via-[#111827]/60 to-transparent"></div>
 
             {/* Text Content */}
             <div className="relative z-10 max-w-2xl space-y-4 md:space-y-6">
-              <div className={slide.badgeClass}>{slide.badge}</div>
+              
 
               <h2 className={`text-4xl md:text-6xl font-black leading-tight whitespace-pre-line ${slide.titleClass}`}>
                 {slide.title}
@@ -102,7 +103,7 @@ export default function HeroSlider() {
                     {slide.oldPrice && (
                       <span className="text-sm line-through text-white/70">{slide.oldPrice}</span>
                     )}
-                    <span className="text-4xl font-black text-[#F59E0B] tracking-tighter drop-shadow-md">
+                    <span className="text-4xl font-black text-[#22C55E] tracking-tighter drop-shadow-md">
                       {slide.newPrice}
                     </span>
                   </div>
@@ -127,7 +128,7 @@ export default function HeroSlider() {
             key={index}
             onClick={() => goToSlide(index)}
             className={`h-2.5 rounded-full transition-all duration-300 shadow-md ${currentSlide === index
-                ? "w-10 bg-[#F59E0B]"
+                ? "w-10 bg-[#22C55E]"
                 : "w-3 bg-white/50 hover:bg-white"
               }`}
             aria-label={`Go to slide ${index + 1}`}
@@ -138,16 +139,47 @@ export default function HeroSlider() {
       {/* Arrows (Optional, show on hover) */}
       <button
         onClick={() => setCurrentSlide((prev) => (prev === 0 ? SLIDES.length - 1 : prev - 1))}
-        className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-[#0F172A]/50 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-[#0F172A] shadow-md z-20 border border-white/10"
+        className="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-[#111827]/50 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-[#111827] shadow-md z-20 border border-white/10"
       >
         <span className="material-symbols-outlined text-2xl" translate="no">chevron_left</span>
       </button>
       <button
         onClick={() => setCurrentSlide((prev) => (prev + 1) % SLIDES.length)}
-        className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-[#0F172A]/50 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-[#0F172A] shadow-md z-20 border border-white/10"
+        className="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-[#111827]/50 backdrop-blur-md flex items-center justify-center text-white opacity-0 group-hover:opacity-100 transition-opacity hover:bg-[#111827] shadow-md z-20 border border-white/10"
       >
         <span className="material-symbols-outlined text-2xl" translate="no">chevron_right</span>
       </button>
     </div>
+
+    {/* Value Proposition Strip */}
+    <div className="w-full bg-[#111827] mt-8 rounded-xl shadow-sm border border-gray-800 overflow-hidden">
+      <div className="grid grid-cols-1 md:grid-cols-3 divide-y md:divide-y-0 md:divide-x divide-gray-800">
+        <div className="flex items-center justify-center gap-4 py-6 px-4">
+          <div className="w-12 h-12 rounded-full border border-[#22C55E]/30 flex items-center justify-center bg-[#22C55E]/10">
+            <span className="material-symbols-outlined text-[#22C55E] text-2xl" translate="no">local_shipping</span>
+          </div>
+          <div>
+            <h4 className="text-white font-bold text-sm">Free Shipping on Orders Over 50€</h4>
+          </div>
+        </div>
+        <div className="flex items-center justify-center gap-4 py-6 px-4">
+          <div className="w-12 h-12 rounded-full border border-[#22C55E]/30 flex items-center justify-center bg-[#22C55E]/10">
+            <span className="material-symbols-outlined text-[#22C55E] text-2xl" translate="no">currency_exchange</span>
+          </div>
+          <div>
+            <h4 className="text-white font-bold text-sm">30-Day Money Back Guarantee</h4>
+          </div>
+        </div>
+        <div className="flex items-center justify-center gap-4 py-6 px-4">
+          <div className="w-12 h-12 rounded-full border border-[#22C55E]/30 flex items-center justify-center bg-[#22C55E]/10">
+            <span className="material-symbols-outlined text-[#22C55E] text-2xl" translate="no">support_agent</span>
+          </div>
+          <div>
+            <h4 className="text-white font-bold text-sm">24/7 Customer Support</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+    </>
   );
 }

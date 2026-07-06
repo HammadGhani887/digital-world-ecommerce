@@ -41,7 +41,7 @@ export default function AddToCartForm({ product }: { product: Product }) {
         </div>
         <button 
           onClick={handleAddToCart}
-          className="flex-grow h-12 bg-[#F59E0B] hover:bg-[#F59E0B]/90 text-white font-bold text-lg rounded-xl shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2"
+          className="flex-grow h-12 bg-[#22C55E] hover:bg-[#16A34A] text-white font-bold text-lg rounded-xl shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all flex items-center justify-center gap-2"
         >
           <span className="material-symbols-outlined text-[20px]">shopping_cart</span>
           Añadir al Carrito

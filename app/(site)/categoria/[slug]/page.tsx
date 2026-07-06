@@ -18,7 +18,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ slug:
   } else if (acceptLanguage && acceptLanguage.toLowerCase().startsWith('en')) {
     lang = 'en';
   }
-  const products = await getProductsByCategory(slug);
+  const products = (await getProductsByCategory(slug)).data;
   const dict = await getDictionary(lang);
   
   return (

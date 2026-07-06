@@ -18,7 +18,7 @@ export default async function SubCategoryPage({ params }: { params: Promise<{ sl
     lang = 'en';
   }
 
-  const products = (await getProductsByCategory(slug)).filter(p => p.subCategorySlug === sub);
+  const products = (await getProductsByCategory(slug)).data.filter(p => p.subCategorySlug === sub);
   const dict = await getDictionary(lang);
   
   return (

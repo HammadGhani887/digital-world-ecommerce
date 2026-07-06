@@ -1,32 +1,32 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-primary: #0F172A;
+  --color-primary: #22C55E;
   --color-on-primary: #ffffff;
-  --color-primary-container: #1E293B;
+  --color-primary-container: #16A34A;
   --color-on-primary-container: #ffffff;
-  --color-primary-fixed: #e2e8f0;
-  --color-on-primary-fixed: #0f172a;
-  --color-primary-fixed-dim: #cbd5e1;
-  --color-on-primary-fixed-variant: #1e293b;
+  --color-primary-fixed: #bbf7d0;
+  --color-on-primary-fixed: #14532d;
+  --color-primary-fixed-dim: #86efac;
+  --color-on-primary-fixed-variant: #166534;
 
-  --color-secondary: #0EA5E9;
+  --color-secondary: #111827;
   --color-on-secondary: #ffffff;
-  --color-secondary-container: #bae6fd;
-  --color-on-secondary-container: #0369a1;
-  --color-secondary-fixed: #e0f2fe;
-  --color-on-secondary-fixed: #0c4a6e;
-  --color-secondary-fixed-dim: #bae6fd;
-  --color-on-secondary-fixed-variant: #0284c7;
+  --color-secondary-container: #1F2937;
+  --color-on-secondary-container: #ffffff;
+  --color-secondary-fixed: #e5e7eb;
+  --color-on-secondary-fixed: #111827;
+  --color-secondary-fixed-dim: #d1d5db;
+  --color-on-secondary-fixed-variant: #374151;
 
-  --color-tertiary: #F59E0B;
+  --color-tertiary: #EF4444;
   --color-on-tertiary: #ffffff;
-  --color-tertiary-container: #fef3c7;
-  --color-on-tertiary-container: #b45309;
-  --color-tertiary-fixed: #fef3c7;
-  --color-on-tertiary-fixed: #78350f;
-  --color-tertiary-fixed-dim: #fde68a;
-  --color-on-tertiary-fixed-variant: #92400e;
+  --color-tertiary-container: #fecaca;
+  --color-on-tertiary-container: #7f1d1d;
+  --color-tertiary-fixed: #fee2e2;
+  --color-on-tertiary-fixed: #7f1d1d;
+  --color-tertiary-fixed-dim: #fca5a5;
+  --color-on-tertiary-fixed-variant: #991b1b;
 
   --color-error: #ba1a1a;
   --color-on-error: #ffffff;

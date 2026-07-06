@@ -76,10 +76,10 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
         {/* Right: Product Details */}
         <div className="md:col-span-5 flex flex-col pt-[16px] md:pt-0">
           <span className="text-[14px] leading-[20px] text-secondary font-bold uppercase tracking-wide mb-[4px]">{product.brand}</span>
-          <h1 className="text-[24px] md:text-[32px] font-bold text-primary mb-[16px] leading-tight">{product.name}</h1>
+          <h1 className="text-[24px] md:text-[32px] font-black text-[#0F172A] mb-[16px] leading-tight">{product.name}</h1>
           
           <div className="flex items-center gap-[8px] mb-[24px]">
-            <div className="flex text-secondary-container">
+            <div className="flex text-[#F59E0B]">
               <span className="material-symbols-outlined" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
               <span className="material-symbols-outlined" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
               <span className="material-symbols-outlined" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
@@ -92,7 +92,7 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
           </div>
           
           <div className="mb-[24px]">
-            <p className="text-[28px] font-bold text-primary">{product.totalPrice.toFixed(2)}€</p>
+            <p className="text-[28px] font-black text-[#0F172A]">{product.totalPrice.toFixed(2)}€</p>
             <p className="text-[12px] text-on-surface-variant">IVA incluido ({product.price.toFixed(2)}€ sin IVA)</p>
           </div>
 
@@ -127,11 +127,11 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
               </button>
             </div>
             <div className="flex flex-col gap-[16px]">
-              <button onClick={handleAddToCart} className="w-full h-12 bg-secondary-container text-on-secondary-container font-bold text-[14px] rounded-lg hover:opacity-90 transition-opacity flex items-center justify-center gap-[8px] shadow-sm">
+              <button onClick={handleAddToCart} className="w-full h-12 bg-[#22C55E] text-white font-bold text-[14px] rounded-lg hover:bg-[#16A34A] transition-colors flex items-center justify-center gap-[8px] shadow-sm">
                 <span className="material-symbols-outlined">shopping_bag</span>
                 Comprar ahora
               </button>
-              <button onClick={handleAddToCart} className="w-full h-12 bg-transparent text-primary border border-primary font-bold text-[14px] rounded-lg hover:bg-surface-container-highest transition-colors flex items-center justify-center gap-[8px]">
+              <button onClick={handleAddToCart} className="w-full h-12 bg-white text-[#0F172A] border border-outline-variant/30 font-bold text-[14px] rounded-lg hover:bg-gray-50 transition-colors flex items-center justify-center gap-[8px] shadow-sm">
                 Añadir al carrito
               </button>
             </div>
@@ -144,7 +144,7 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
                 <img src="/images/support_agent.png" alt="Support Agent" className="w-full h-full object-cover" />
               </div>
               <div>
-                <h3 className="text-[16px] font-bold text-primary">¿Necesitas ayuda?</h3>
+                <h3 className="text-[16px] font-black text-[#0F172A]">¿Necesitas ayuda?</h3>
                 <p className="text-[14px] text-on-surface-variant">Contacta con nuestro experto</p>
               </div>
             </div>
@@ -178,7 +178,7 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
 
           {/* Frequently Bought Together (Mini Related Products) */}
           <div className="border-t border-outline-variant pt-[24px]">
-            <h3 className="text-[16px] font-bold text-primary mb-[16px]">Frecuentemente comprados juntos</h3>
+            <h3 className="text-[16px] font-black text-[#0F172A] mb-[16px]">Frecuentemente comprados juntos</h3>
             <div className="flex flex-col gap-[12px]">
               {relatedProducts.slice(0, 3).map((prod) => (
                 <Link key={`mini-${prod.id}`} href={`/product/${prod.slug}`} className="flex items-center gap-[12px] group">
@@ -186,8 +186,8 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
                     <img className="w-full h-full object-contain mix-blend-multiply group-hover:scale-110 transition-transform" src={prod.imageUrl} alt={prod.name} />
                   </div>
                   <div className="flex flex-col flex-grow">
-                    <span className="text-[12px] font-medium text-primary line-clamp-2 group-hover:text-secondary transition-colors">{prod.name}</span>
-                    <span className="text-[14px] font-bold text-primary mt-1">{prod.totalPrice.toFixed(2)}€</span>
+                    <span className="text-[12px] font-bold text-[#0F172A] line-clamp-2 group-hover:text-[#22C55E] transition-colors">{prod.name}</span>
+                    <span className="text-[14px] font-black text-[#0F172A] mt-1">{prod.totalPrice.toFixed(2)}€</span>
                   </div>
                   <button className="w-8 h-8 rounded-full border border-outline-variant flex items-center justify-center text-on-surface-variant hover:border-secondary hover:text-secondary transition-colors flex-shrink-0">
                     <span className="material-symbols-outlined text-[16px]">add</span>
@@ -226,7 +226,7 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
           {activeTab === 'description' && (
             <div className="grid grid-cols-1 md:grid-cols-2 gap-[40px]">
               <div>
-                <h3 className="text-[24px] font-bold mb-[16px] text-primary">Rendimiento industrial para tu negocio</h3>
+                <h3 className="text-[24px] font-black mb-[16px] text-[#0F172A]">Rendimiento industrial para tu negocio</h3>
                 <p className="mb-[24px]">{product.description}</p>
                 <p>Equipado con los mejores componentes para asegurar que tu software de gestión funcione sin interrupciones durante los picos de trabajo.</p>
               </div>
@@ -252,16 +252,16 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
                 <tbody>
                   {product.features?.map((feature: string, idx: number) => (
                     <tr key={idx} className="border-b border-outline-variant/50 last:border-0 hover:bg-surface-container-low transition-colors">
-                      <th className="py-4 px-6 font-bold text-primary w-1/3 bg-surface-container-lowest border-r border-outline-variant/30">Característica {idx + 1}</th>
+                      <th className="py-4 px-6 font-black text-[#0F172A] w-1/3 bg-surface-container-lowest border-r border-outline-variant/30">Característica {idx + 1}</th>
                       <td className="py-4 px-6 text-on-surface-variant">{feature}</td>
                     </tr>
                   ))}
                   <tr className="border-b border-outline-variant/50 hover:bg-surface-container-low transition-colors">
-                    <th className="py-4 px-6 font-bold text-primary bg-surface-container-lowest border-r border-outline-variant/30">Fabricante</th>
+                    <th className="py-4 px-6 font-black text-[#0F172A] bg-surface-container-lowest border-r border-outline-variant/30">Fabricante</th>
                     <td className="py-4 px-6 text-on-surface-variant">{product.brand}</td>
                   </tr>
                   <tr className="border-b border-outline-variant/50 hover:bg-surface-container-low transition-colors">
-                    <th className="py-4 px-6 font-bold text-primary bg-surface-container-lowest border-r border-outline-variant/30">SKU</th>
+                    <th className="py-4 px-6 font-black text-[#0F172A] bg-surface-container-lowest border-r border-outline-variant/30">SKU</th>
                     <td className="py-4 px-6 text-on-surface-variant">{product.id.toUpperCase()}</td>
                   </tr>
                 </tbody>
@@ -270,28 +270,28 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
           )}
           {activeTab === 'reviews' && (
             <div className="flex flex-col gap-6">
-              <h3 className="text-[24px] font-bold text-primary mb-2">Reseñas detalladas</h3>
+              <h3 className="text-[24px] font-black text-[#0F172A] mb-2">Reseñas detalladas</h3>
               <div className="border-b border-outline-variant/30 pb-6">
-                <div className="flex items-center gap-2 mb-2 text-secondary-container">
+                <div className="flex items-center gap-2 mb-2 text-[#F59E0B]">
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                 </div>
-                <h4 className="font-bold text-primary">Excelente máquina, muy robusta</h4>
+                <h4 className="font-bold text-[#0F172A]">Excelente máquina, muy robusta</h4>
                 <p className="text-on-surface-variant text-[14px] mt-2">Compramos este equipo para nuestro restaurante y ha superado las expectativas. La pantalla responde súper rápido y no se calienta nada. Lo recomendaría a cualquier negocio que necesite rapidez.</p>
                 <div className="text-[12px] text-outline mt-2">Por Carlos M. - Hace 2 semanas</div>
               </div>
               <div className="border-b border-outline-variant/30 pb-6">
-                <div className="flex items-center gap-2 mb-2 text-secondary-container">
+                <div className="flex items-center gap-2 mb-2 text-[#F59E0B]">
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                   <span className="material-symbols-outlined text-[18px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                   <span className="material-symbols-outlined text-[18px]">star_half</span>
                 </div>
-                <h4 className="font-bold text-primary">Buena relación calidad-precio</h4>
+                <h4 className="font-bold text-[#0F172A]">Buena relación calidad-precio</h4>
                 <p className="text-on-surface-variant text-[14px] mt-2">El equipo es tal cual se describe. Llegó al día siguiente de pedirlo. La única pega es que pesa un poco más de lo esperado, pero una vez instalado en el mostrador no es un problema.</p>
                 <div className="text-[12px] text-outline mt-2">Por Laura G. - Hace 1 mes</div>
               </div>
@@ -302,18 +302,18 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
 
       {/* Customer Feedback Summary Section */}
       <section className="mb-[64px] bg-surface-container-lowest border border-outline-variant rounded-xl p-[32px] md:p-[48px] shadow-sm">
-        <h2 className="text-[24px] font-bold text-primary mb-[32px] text-center">Opiniones de clientes</h2>
+        <h2 className="text-[24px] font-black text-[#0F172A] mb-[32px] text-center">Opiniones de clientes</h2>
         <div className="flex flex-col md:flex-row items-center justify-center gap-[48px] md:gap-[80px]">
           {/* Average Score */}
           <div className="flex flex-col items-center text-center">
-            <div className="flex items-center text-secondary-container mb-2">
+            <div className="flex items-center text-[#F59E0B] mb-2">
               <span className="material-symbols-outlined text-[32px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
               <span className="material-symbols-outlined text-[32px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
               <span className="material-symbols-outlined text-[32px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
               <span className="material-symbols-outlined text-[32px]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
               <span className="material-symbols-outlined text-[32px]">star_half</span>
             </div>
-            <p className="text-[48px] font-bold text-primary leading-none">4.8</p>
+            <p className="text-[48px] font-black text-[#0F172A] leading-none">4.8</p>
             <p className="text-[14px] text-on-surface-variant mt-2">Basado en 24 opiniones</p>
           </div>
           
@@ -328,10 +328,10 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
             ].map((row) => (
               <div key={row.stars} className="flex items-center gap-3 text-[14px]">
                 <div className="flex items-center gap-1 w-12 text-on-surface-variant font-medium">
-                  {row.stars} <span className="material-symbols-outlined text-[14px] text-secondary-container" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
+                  {row.stars} <span className="material-symbols-outlined text-[14px] text-[#F59E0B]" style={{fontVariationSettings: "'FILL' 1"}}>star</span>
                 </div>
                 <div className="flex-grow h-2 bg-surface-container-high rounded-full overflow-hidden">
-                  <div className="h-full bg-secondary-container rounded-full" style={{ width: `${row.pct}%` }}></div>
+                  <div className="h-full bg-[#F59E0B] rounded-full" style={{ width: `${row.pct}%` }}></div>
                 </div>
                 <div className="w-8 text-right text-on-surface-variant">{row.count}</div>
               </div>
@@ -339,7 +339,7 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
           </div>
         </div>
         <div className="mt-[32px] text-center">
-          <button className="px-[24px] py-[12px] border border-outline-variant text-primary font-bold rounded-lg hover:bg-surface-container-low transition-colors">
+          <button className="px-[24px] py-[12px] bg-[#22C55E] text-white font-bold rounded-lg hover:bg-[#16A34A] transition-colors shadow-sm">
             Leer todas las opiniones
           </button>
         </div>
@@ -372,7 +372,7 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
 
       {/* Related Products */}
       <section className="mb-[64px]">
-        <h2 className="text-[24px] font-bold text-primary mb-[24px]">Productos relacionados</h2>
+        <h2 className="text-[24px] font-black text-[#0F172A] mb-[24px]">Productos relacionados</h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-[24px]">
           {relatedProducts.map((prod) => (
             <div key={prod.id} className="bg-surface-container-lowest border border-outline-variant rounded-xl p-[16px] flex flex-col group hover:shadow-lg transition-shadow duration-300">
@@ -381,10 +381,10 @@ export default function ProductDetailsContent({ product, relatedProducts }: { pr
               </Link>
               <span className="text-[12px] text-on-surface-variant mb-[8px] uppercase font-medium">{prod.categorySlug}</span>
               <Link href={`/product/${prod.slug}`}>
-                <h3 className="text-[14px] font-bold text-primary mb-[8px] line-clamp-2 hover:text-secondary transition-colors">{prod.name}</h3>
+                <h3 className="text-[14px] font-bold text-[#0F172A] mb-[8px] line-clamp-2 hover:text-[#22C55E] transition-colors">{prod.name}</h3>
               </Link>
-              <p className="text-[16px] font-bold text-primary mt-auto">{prod.totalPrice.toFixed(2)}€</p>
-              <Link href={`/product/${prod.slug}`} className="mt-[16px] w-full py-[8px] border border-primary text-primary rounded font-medium text-[14px] hover:bg-primary hover:text-on-primary transition-colors text-center block">
+              <p className="text-[16px] font-black text-[#0F172A] mt-auto">{prod.totalPrice.toFixed(2)}€</p>
+              <Link href={`/product/${prod.slug}`} className="mt-[16px] w-full py-[8px] bg-[#22C55E] text-white rounded font-bold text-[14px] hover:bg-[#16A34A] transition-colors text-center block">
                 Ver detalles
               </Link>
             </div>

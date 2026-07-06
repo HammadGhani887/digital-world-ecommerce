@@ -39,61 +39,61 @@ export default function HomePageContent({ dict }: { dict: any }) {
           <div ref={categoryRef} className="flex overflow-x-auto items-center hide-scrollbar snap-x snap-mandatory">
             
             <Link href="/category/packs" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">point_of_sale</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">point_of_sale</span>
               <span className="text-sm font-bold text-[#0F172A]">Packs TPV</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
             
             <Link href="/category/terminales" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">monitor</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">monitor</span>
               <span className="text-sm font-bold text-[#0F172A]">Terminales</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
             
             <Link href="/category/lectores" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">qr_code_scanner</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">qr_code_scanner</span>
               <span className="text-sm font-bold text-[#0F172A]">Lectores</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
 
             <Link href="/category/software" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">app_shortcut</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">app_shortcut</span>
               <span className="text-sm font-bold text-[#0F172A]">Software TPV</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
 
             <Link href="/category/balanzas" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">scale</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">scale</span>
               <span className="text-sm font-bold text-[#0F172A]">Balanzas</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
 
             <Link href="/category/cajones" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">payments</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">payments</span>
               <span className="text-sm font-bold text-[#0F172A]">Cajones</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
 
             <Link href="/category/impresoras" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">print</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">print</span>
               <span className="text-sm font-bold text-[#0F172A]">Impresoras</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
 
             <Link href="/category/kioscos" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">touch_app</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">touch_app</span>
               <span className="text-sm font-bold text-[#0F172A]">Kioscos</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
 
             <Link href="/category/consumibles" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">receipt_long</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">receipt_long</span>
               <span className="text-sm font-bold text-[#0F172A]">Consumibles</span>
             </Link>
             <div className="w-px h-16 bg-outline-variant/30 flex-shrink-0"></div>
 
             <Link href="/category/accesorios" className="flex flex-col items-center justify-center gap-3 group min-w-[130px] snap-start hover:bg-[#F8FAFC] transition-colors rounded-xl py-4">
-              <span className="material-symbols-outlined text-[36px] font-light text-[#0EA5E9] group-hover:-translate-y-1 transition-transform" translate="no">cable</span>
+              <span className="material-symbols-outlined text-[36px] font-light text-[#22C55E] group-hover:-translate-y-1 transition-transform" translate="no">cable</span>
               <span className="text-sm font-bold text-[#0F172A]">Accesorios</span>
             </Link>
 
@@ -101,38 +101,16 @@ export default function HomePageContent({ dict }: { dict: any }) {
         </div>
       </div>
 
-      {/* TrustSignals */}
-      <section className="container mx-auto px-4 lg:px-8 py-10 border-b border-outline-variant/30 max-w-[1280px]">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
-          <div className="flex flex-col items-center">
-            <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center text-[#0F172A] shadow-sm mb-4">
-              <span className="material-symbols-outlined text-2xl" translate="no">local_shipping</span>
-            </div>
-            <h3 className="font-bold text-sm tracking-widest text-[#0F172A] uppercase">ENVÍO GRATUITO</h3>
-          </div>
-          <div className="flex flex-col items-center">
-            <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center text-[#0F172A] shadow-sm mb-4">
-              <span className="material-symbols-outlined text-2xl" translate="no">support_agent</span>
-            </div>
-            <h3 className="font-bold text-sm tracking-widest text-[#0F172A] uppercase">SOPORTE A MEDIDA</h3>
-          </div>
-          <div className="flex flex-col items-center">
-            <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center text-[#0F172A] shadow-sm mb-4">
-              <span className="material-symbols-outlined text-2xl" translate="no">event_available</span>
-            </div>
-            <h3 className="font-bold text-sm tracking-widest text-[#0F172A] uppercase">PRUEBA DE 14 DÍAS</h3>
-          </div>
-        </div>
-      </section>
+
 
       {/* LatestNews Section */}
       <section className="container mx-auto px-4 lg:px-8 py-12 max-w-[1280px]">
         <div className="mb-8 flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
           <div>
-            <p className="text-sm text-on-surface-variant mb-2">Las últimas novedades en terminales, recién llegados para ti.</p>
+            <p className="text-sm text-[#334155] mb-2">Las últimas novedades en terminales, recién llegados para ti.</p>
             <h2 className="text-2xl font-bold text-[#0F172A] uppercase tracking-wide">LO ÚLTIMO EN TPV</h2>
           </div>
-          <Link className="text-sm font-bold text-[#0F172A] hover:text-[#0F172A]/80 flex items-center bg-surface-container-high py-2 px-4 rounded-full transition-colors" href="/category/novedades">
+          <Link className="text-sm font-bold text-[#0F172A] hover:text-[#0EA5E9] flex items-center bg-white border border-outline-variant/30 py-2 px-4 rounded-full transition-colors shadow-sm" href="/category/novedades">
             Ver todas las ofertas <span className="material-symbols-outlined ml-1 text-[16px]" translate="no">chevron_right</span>
           </Link>
         </div>
@@ -150,13 +128,13 @@ export default function HomePageContent({ dict }: { dict: any }) {
           <div ref={latestRef} className="flex overflow-x-auto space-x-6 pb-4 hide-scrollbar snap-x snap-mandatory">
             
             {/* Product Card 1 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
-              <span className="absolute top-4 left-4 bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Más vendido</span>
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+              <span className="absolute top-4 left-4 bg-[#22C55E] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Más vendido</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Pack TPV Completo" className="object-contain h-full w-full mix-blend-multiply" src="/images/pos_bundle.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Pack TPV Completo 15" Táctil + Impresora + Cajón</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Pack TPV Completo 15" Táctil + Impresora + Cajón</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">399,00€</span>
@@ -166,70 +144,74 @@ export default function HomePageContent({ dict }: { dict: any }) {
                     <span>5.0</span> <span className="material-symbols-outlined text-[12px] ml-1" style={{fontVariationSettings: "'FILL' 1"}} translate="no">star</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Product Card 2 (Exhausted) */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-[#F8FAFC] rounded-2xl p-4 relative flex flex-col border border-outline-variant/20 opacity-75">
-              <span className="absolute top-4 left-4 bg-gray-800 text-white text-[10px] font-bold px-2 py-1 rounded z-10">Agotado</span>
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 opacity-75">
+              <span className="absolute top-4 left-4 bg-gray-300 text-gray-700 text-[10px] font-bold px-2 py-1 rounded z-10">Agotado</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4 relative">
                 <img alt="TPV Compacto" className="object-contain h-full w-full grayscale mix-blend-multiply" src="/images/compact_pos.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">TPV Compacto All-in-One 11" | Intel J1900 | 4GB RAM | 64GB SSD</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">TPV Compacto All-in-One 11" | Intel J1900 | 4GB RAM | 64GB SSD</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">249,00€</span>
                     <span className="text-on-surface-variant line-through text-xs">349,00€</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Product Card 3 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
               <div className="absolute top-4 left-4 flex flex-col gap-1 z-10">
-                <span className="bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded inline-block w-fit">Ahorra 40,00€</span>
+                <span className="bg-[#EF4444] text-white text-[10px] font-bold px-2 py-1 rounded inline-block w-fit">Ahorra 40,00€</span>
               </div>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Impresora Térmica Epson" className="object-contain h-full w-full mix-blend-multiply" src="/images/thermal_printer.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Impresora Térmica de Tickets 80mm | Corte Automático | USB + Ethernet</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Impresora Térmica de Tickets 80mm | Corte Automático | USB + Ethernet</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">89,00€</span>
                     <span className="text-on-surface-variant line-through text-xs">129,00€</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Product Card 4 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
-              <span className="absolute top-4 left-4 bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Nuevo</span>
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+              <span className="absolute top-4 left-4 bg-[#22C55E] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Nuevo</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Lector de Códigos Zebra" className="object-contain h-full w-full mix-blend-multiply" src="/images/barcode_scanner.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Lector de Códigos de Barras Inalámbrico 2D con Base de Carga</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Lector de Códigos de Barras Inalámbrico 2D con Base de Carga</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">119,00€</span>
                     <span className="text-on-surface-variant line-through text-xs">159,00€</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Product Card 5 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
-              <span className="absolute top-4 left-4 bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Nuevo</span>
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+              <span className="absolute top-4 left-4 bg-[#22C55E] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Nuevo</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Monitor Secundario" className="object-contain h-full w-full mix-blend-multiply" src="/images/terminal_15.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Monitor Secundario 10.1" para Cliente | Ideal para Publicidad</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Monitor Secundario 10.1" para Cliente | Ideal para Publicidad</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">145,00€</span>
@@ -238,33 +220,35 @@ export default function HomePageContent({ dict }: { dict: any }) {
                     <span>4.9</span> <span className="material-symbols-outlined text-[12px] ml-1" style={{fontVariationSettings: "'FILL' 1"}} translate="no">star</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Product Card 6 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
-              <span className="absolute top-4 left-4 bg-[#0EA5E9] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Software</span>
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+              <span className="absolute top-4 left-4 bg-[#22C55E] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Software</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
-                <img alt="Software TPV Hostelería" className="object-contain h-full w-full mix-blend-multiply" src="/images/pos_software_pro.png"/>
+                <img alt="Software TPV Hostelería" className="object-contain h-full w-full mix-blend-multiply" src="/images/promo_productivity_banner.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Licencia Software TPV Hostelería Pro | Pago Único</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Licencia Software TPV Hostelería Pro | Pago Único</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">299,00€</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Product Card 7 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
               <span className="absolute top-4 left-4 bg-[#0EA5E9] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Logística</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
-                <img alt="Logistics Solutions" className="object-contain h-full w-full mix-blend-multiply" src="/images/logistics_solutions.png"/>
+                <img alt="Logistics Solutions" className="object-contain h-full w-full mix-blend-multiply" src="/images/promo_checkout_premium.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Soluciones de Logística Avanzada | PDA Rugerizada Almacén</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Soluciones de Logística Avanzada | PDA Rugerizada Almacén</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">549,00€</span>
@@ -273,6 +257,7 @@ export default function HomePageContent({ dict }: { dict: any }) {
                     <span>5.0</span> <span className="material-symbols-outlined text-[12px] ml-1" style={{fontVariationSettings: "'FILL' 1"}} translate="no">star</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
@@ -284,34 +269,66 @@ export default function HomePageContent({ dict }: { dict: any }) {
       <section className="container mx-auto px-4 lg:px-8 py-8 max-w-[1280px]">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <Link href="/financiacion" className="bg-white rounded-2xl p-6 flex flex-col justify-between border border-outline-variant/30 shadow-sm hover:shadow-md transition-all group overflow-hidden relative min-h-[160px]">
-            <div className="absolute top-0 right-0 w-32 h-32 bg-[#F8FAFC] rounded-full -mr-10 -mt-10 opacity-50 group-hover:scale-110 transition-transform"></div>
+            <div className="absolute top-0 right-0 w-32 h-32 bg-white rounded-full -mr-10 -mt-10 opacity-50 group-hover:scale-110 transition-transform"></div>
             <div className="relative z-10">
-              <span className="material-symbols-outlined text-[32px] text-[#0EA5E9] mb-4" translate="no">credit_score</span>
-              <h3 className="font-bold text-[#0F172A] text-lg mb-2">Pago a plazos en 3, 6 o 12 meses</h3>
+              <span className="material-symbols-outlined text-[32px] text-[#22C55E] mb-4" translate="no">credit_score</span>
+              <h3 className="font-black text-[#0F172A] text-lg mb-2">Pago a plazos en 3, 6 o 12 meses</h3>
               <p className="text-xs text-on-surface-variant mb-4">Financia tu equipamiento de forma rápida, segura y 100% online con SeQura.</p>
-              <span className="text-sm font-bold text-[#0EA5E9] group-hover:underline">Saber más ➔</span>
+              <span className="text-sm font-bold text-[#22C55E] group-hover:underline">Saber más ➔</span>
             </div>
           </Link>
           
           <Link href="/category/software" className="bg-[#0F172A] text-white rounded-2xl p-6 flex flex-col justify-between shadow-sm hover:shadow-md transition-all group overflow-hidden relative min-h-[160px]">
             <div className="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full -mr-10 -mt-10 opacity-50 group-hover:scale-110 transition-transform"></div>
             <div className="relative z-10">
-              <span className="material-symbols-outlined text-[32px] text-[#F59E0B] mb-4" translate="no">developer_board</span>
+              <span className="material-symbols-outlined text-[32px] text-[#22C55E] mb-4" translate="no">developer_board</span>
               <h3 className="font-bold text-white text-lg mb-2">Software TPV Profesional</h3>
               <p className="text-xs text-white/70 mb-4">Avanzado, fácil de usar y con control total de tu negocio. Para Hostelería y Retail.</p>
-              <span className="text-sm font-bold text-[#F59E0B] group-hover:underline">Descubrir ➔</span>
+              <span className="text-sm font-bold text-[#22C55E] group-hover:underline">Descubrir ➔</span>
             </div>
           </Link>
           
           <Link href="/servicios" className="bg-white rounded-2xl p-6 flex flex-col justify-between border border-outline-variant/30 shadow-sm hover:shadow-md transition-all group overflow-hidden relative min-h-[160px]">
-            <div className="absolute top-0 right-0 w-32 h-32 bg-[#F8FAFC] rounded-full -mr-10 -mt-10 opacity-50 group-hover:scale-110 transition-transform"></div>
+            <div className="absolute top-0 right-0 w-32 h-32 bg-white rounded-full -mr-10 -mt-10 opacity-50 group-hover:scale-110 transition-transform"></div>
             <div className="relative z-10">
-              <span className="material-symbols-outlined text-[32px] text-[#0EA5E9] mb-4" translate="no">engineering</span>
-              <h3 className="font-bold text-[#0F172A] text-lg mb-2">Servicio de Instalación TPV</h3>
+              <span className="material-symbols-outlined text-[32px] text-[#22C55E] mb-4" translate="no">engineering</span>
+              <h3 className="font-black text-[#0F172A] text-lg mb-2">Servicio de Instalación TPV</h3>
               <p className="text-xs text-on-surface-variant mb-4">Si tu negocio lo necesita, un técnico cualificado se desplazará para dejar todo listo.</p>
-              <span className="text-sm font-bold text-[#0EA5E9] group-hover:underline">Ver detalles ➔</span>
+              <span className="text-sm font-bold text-[#22C55E] group-hover:underline">Ver detalles ➔</span>
             </div>
           </Link>
+        </div>
+      </section>
+
+
+      {/* Promo Banner: Boost Your Productivity */}
+      <section className="container mx-auto px-4 lg:px-8 py-16 max-w-[1280px]">
+        <div className="w-full bg-[#0F172A] rounded-[2.5rem] p-8 md:p-16 grid grid-cols-1 md:grid-cols-2 items-center gap-12 shadow-2xl relative overflow-hidden group border border-outline-variant/10">
+          {/* Subtle Background Glow */}
+          <div className="absolute -left-[20%] -top-[50%] w-[70%] h-[200%] bg-[#22C55E]/10 blur-[120px] rounded-full pointer-events-none group-hover:bg-[#22C55E]/20 transition-all duration-700"></div>
+          
+          <div className="relative z-10 w-full text-center md:text-left flex flex-col justify-center">
+            <span className="inline-block py-1.5 px-5 rounded-full bg-[#22C55E]/10 text-[#22C55E] text-xs font-black uppercase tracking-widest mb-6 border border-[#22C55E]/20">Equipamiento Premium</span>
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-white mb-6 leading-[1.1] tracking-tight">
+              Boost Your <br className="hidden md:block" />
+              <span className="text-[#22C55E]">Productivity</span>
+            </h2>
+            <p className="text-[#94A3B8] text-lg mb-10 leading-relaxed font-medium w-full lg:w-[90%] mx-auto md:mx-0">
+              Equip your workspace with our premium selection of advanced peripherals. From high-speed 2D scanners to intelligent POS accessories, we provide the ultimate tools to streamline your operations.
+            </p>
+            <Link href="/category/accesorios" className="inline-flex items-center justify-center bg-[#22C55E] text-white font-bold text-[15px] py-4 px-10 rounded-xl hover:bg-[#16A34A] transition-all duration-300 hover:scale-105 hover:shadow-[0_0_25px_rgba(34,197,94,0.4)]">
+              Descubrir Colección
+              <span className="material-symbols-outlined ml-2 text-[20px]" translate="no">arrow_forward</span>
+            </Link>
+          </div>
+          
+          <div className="relative z-10 w-full flex justify-center md:justify-end items-center">
+            <div className="relative">
+              {/* Image Glow */}
+              <div className="absolute inset-0 bg-[#22C55E]/20 blur-[80px] rounded-full transform group-hover:scale-110 transition-all duration-700"></div>
+              <img src="/images/premium_pos_accessories.png" alt="Premium POS Accessories" className="w-full max-w-[400px] md:max-w-[500px] lg:max-w-[600px] object-contain relative z-10 drop-shadow-[0_30px_50px_rgba(0,0,0,0.6)] transform group-hover:scale-105 group-hover:-translate-y-4 transition-all duration-700 ease-out" />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -319,10 +336,10 @@ export default function HomePageContent({ dict }: { dict: any }) {
       <section className="container mx-auto px-4 lg:px-8 py-12 max-w-[1280px]">
         <div className="mb-8 flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
           <div>
-            <p className="text-sm text-on-surface-variant mb-2">Los equipos más elegidos por comercios de toda España.</p>
+            <p className="text-sm text-[#334155] mb-2">Los equipos más elegidos por comercios de toda España.</p>
             <h2 className="text-2xl font-bold text-[#0F172A] uppercase tracking-wide">LOS MÁS VENDIDOS</h2>
           </div>
-          <Link className="text-sm font-bold text-[#0F172A] hover:text-[#0F172A]/80 flex items-center bg-surface-container-high py-2 px-4 rounded-full transition-colors" href="/category/mas-vendidos">
+          <Link className="text-sm font-bold text-[#0F172A] hover:text-[#0EA5E9] flex items-center bg-white border border-outline-variant/30 py-2 px-4 rounded-full transition-colors shadow-sm" href="/category/mas-vendidos">
             Ver disponibles <span className="material-symbols-outlined ml-1 text-[16px]" translate="no">chevron_right</span>
           </Link>
         </div>
@@ -340,15 +357,15 @@ export default function HomePageContent({ dict }: { dict: any }) {
           <div ref={bestSellersRef} className="flex overflow-x-auto space-x-6 pb-4 hide-scrollbar snap-x snap-mandatory">
             
             {/* Card 1 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
               <div className="absolute top-4 left-4 flex flex-col gap-1 z-10">
-                <span className="bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded inline-block w-fit">Ahorra 150,00€</span>
+                <span className="bg-[#EF4444] text-white text-[10px] font-bold px-2 py-1 rounded inline-block w-fit">Ahorra 150,00€</span>
               </div>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Cajón Portamonedas" className="object-contain h-full w-full mix-blend-multiply" src="/images/cash_drawer.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Cajón Portamonedas Metálico Automático 41x41 Negro</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Cajón Portamonedas Metálico Automático 41x41 Negro</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">35,00€</span>
@@ -358,11 +375,12 @@ export default function HomePageContent({ dict }: { dict: any }) {
                     <span>5.0</span> <span className="material-symbols-outlined text-[12px] ml-1" style={{fontVariationSettings: "'FILL' 1"}} translate="no">star</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Card 2 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
               <div className="absolute top-4 left-4 flex flex-col gap-1 z-10">
                 <span className="bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded inline-block w-fit">Reacondicionado Grado A</span>
                 <span className="bg-[#0EA5E9] text-white text-[10px] font-bold px-2 py-1 rounded inline-block w-fit">Táctil</span>
@@ -371,7 +389,7 @@ export default function HomePageContent({ dict }: { dict: any }) {
                 <img alt="Terminal TPV 15" className="object-contain h-full w-full mix-blend-multiply" src="/images/terminal_15.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Terminal TPV 15" Capacitivo | Intel Core i3 | 8GB RAM | 256GB SSD</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Terminal TPV 15" Capacitivo | Intel Core i3 | 8GB RAM | 256GB SSD</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">199,00€</span>
@@ -381,17 +399,18 @@ export default function HomePageContent({ dict }: { dict: any }) {
                     <span>5.0</span> <span className="material-symbols-outlined text-[12px] ml-1" style={{fontVariationSettings: "'FILL' 1"}} translate="no">star</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Card 3 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
-              <span className="absolute top-4 left-4 bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Ahorra 800,00€</span>
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+              <span className="absolute top-4 left-4 bg-[#EF4444] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Ahorra 800,00€</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Kiosco Autopedido" className="object-contain h-full w-full mix-blend-multiply" src="/images/kiosk_24.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Kiosco de Autopedido 24" con Soporte de Pie y Datáfono Integrado</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Kiosco de Autopedido 24" con Soporte de Pie y Datáfono Integrado</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">899,00€</span>
@@ -401,34 +420,36 @@ export default function HomePageContent({ dict }: { dict: any }) {
                     <span>4.8</span> <span className="material-symbols-outlined text-[12px] ml-1" style={{fontVariationSettings: "'FILL' 1"}} translate="no">star</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Card 4 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
               <span className="absolute top-4 left-4 bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Outlet</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Balanza Comercial" className="object-contain h-full w-full mix-blend-multiply" src="/images/commercial_scale.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Balanza Comercial Reacondicionada con Impresora de Etiquetas</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Balanza Comercial Reacondicionada con Impresora de Etiquetas</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">159,00€</span>
                     <span className="text-on-surface-variant line-through text-xs">299,00€</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Card 5 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
               <span className="absolute top-4 left-4 bg-[#0EA5E9] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Más vendido</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Pack 50 Rollos" className="object-contain h-full w-full mix-blend-multiply" src="/images/thermal_printer.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Caja 50 Rollos Papel Térmico 80x80mm Libre de BPA</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Caja 50 Rollos Papel Térmico 80x80mm Libre de BPA</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">45,00€</span>
@@ -437,23 +458,25 @@ export default function HomePageContent({ dict }: { dict: any }) {
                     <span>4.9</span> <span className="material-symbols-outlined text-[12px] ml-1" style={{fontVariationSettings: "'FILL' 1"}} translate="no">star</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
             {/* Card 6 */}
-            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/10 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
-              <span className="absolute top-4 left-4 bg-[#F59E0B] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Ahorra 50,00€</span>
+            <div className="min-w-[280px] w-[280px] snap-start bg-white rounded-2xl p-4 relative flex flex-col border border-outline-variant/30 shadow-sm hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300 cursor-pointer">
+              <span className="absolute top-4 left-4 bg-[#EF4444] text-white text-[10px] font-bold px-2 py-1 rounded z-10">Ahorra 50,00€</span>
               <div className="h-48 w-full mb-4 bg-white rounded-xl flex items-center justify-center p-4">
                 <img alt="Pack TPV Retail" className="object-contain h-full w-full mix-blend-multiply" src="/images/pos_bundle.png"/>
               </div>
               <div className="flex-grow flex flex-col justify-between text-center">
-                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#0EA5E9] transition-colors">Pack TPV Retail + Lector Código de Barras + Cajón Automático</h3>
+                <h3 className="text-sm font-bold text-[#0F172A] mb-2 line-clamp-2 group-hover:text-[#22C55E] transition-colors">Pack TPV Retail + Lector Código de Barras + Cajón Automático</h3>
                 <div>
                   <div className="flex justify-center items-center space-x-2 mb-1">
                     <span className="text-[#0F172A] font-black text-[22px]">449,00€</span>
                     <span className="text-on-surface-variant line-through text-xs">499,00€</span>
                   </div>
                 </div>
+                <button className="w-full bg-[#22C55E] text-white font-bold py-2.5 rounded-lg mt-4 hover:bg-[#16A34A] hover:shadow-[0_0_15px_rgba(34,197,94,0.6)] transition-all duration-300">Shop Now</button>
               </div>
             </div>
 
@@ -463,7 +486,7 @@ export default function HomePageContent({ dict }: { dict: any }) {
 
       {/* FindYourIdealProduct Section */}
       <section className="container mx-auto px-4 lg:px-8 py-12 max-w-[1280px]">
-        <h2 className="text-2xl font-bold text-[#0F172A] uppercase tracking-wide mb-8">ENCUENTRA TU PRODUCTO IDEAL</h2>
+        <h2 className="text-2xl font-bold text-white uppercase tracking-wide mb-8">ENCUENTRA TU PRODUCTO IDEAL</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 h-[300px]">
           {/* Studying Banner */}
           <Link className="relative rounded-2xl overflow-hidden group block h-full shadow-md" href="/category/comercio">
@@ -484,17 +507,19 @@ export default function HomePageContent({ dict }: { dict: any }) {
 
       {/* Trust & Authority Block */}
       <section className="container mx-auto px-4 lg:px-8 py-12 max-w-[1280px]">
-        <div className="bg-white border border-outline-variant/30 rounded-2xl p-8 md:p-12 shadow-sm flex flex-col md:flex-row gap-8 items-center">
-          <div className="flex-shrink-0">
-            <div className="w-20 h-20 bg-[#0EA5E9] rounded-2xl flex items-center justify-center transform rotate-3 shadow-lg">
+        <div className="bg-[#111827] border border-[#22C55E]/20 rounded-2xl p-8 md:p-12 shadow-2xl flex flex-col md:flex-row gap-8 items-center relative overflow-hidden">
+          {/* Subtle glow effect in the background */}
+          <div className="absolute -top-24 -right-24 w-48 h-48 bg-[#22C55E]/10 rounded-full blur-3xl pointer-events-none"></div>
+          <div className="flex-shrink-0 relative z-10">
+            <div className="w-20 h-20 bg-[#22C55E] rounded-2xl flex items-center justify-center transform rotate-3 shadow-lg shadow-[#22C55E]/20">
               <span className="material-symbols-outlined text-white text-[40px]" translate="no">verified</span>
             </div>
           </div>
           <div>
-            <h2 className="text-2xl font-black text-[#0F172A] mb-4">Especialistas en Soluciones para Comercio, Logística y Almacenaje</h2>
-            <p className="text-[#334155] mb-4 font-medium">Contamos con una amplia experiencia y gran capacidad de adaptación e implantación de componentes en el punto de venta, la logística o la movilidad de su negocio u operarios.</p>
-            <p className="text-on-surface-variant text-sm mb-6">Eligiendo el hardware TPV adecuado y el software apropiado junto a TPV Soluciones, dispondrás en tu negocio de una de las inversiones más fiables y avanzadas del sector profesional en cuanto a calidad de producto y servicio post-venta.</p>
-            <Link href="/quienes-somos" className="text-[#0EA5E9] font-bold text-sm uppercase tracking-wide hover:underline inline-flex items-center">
+            <h2 className="text-2xl font-black text-white mb-4 relative z-10">Especialistas en Soluciones para Comercio, Logística y Almacenaje</h2>
+            <p className="text-gray-300 mb-4 font-medium relative z-10">Contamos con una amplia experiencia y gran capacidad de adaptación e implantación de componentes en el punto de venta, la logística o la movilidad de su negocio u operarios.</p>
+            <p className="text-gray-400 text-sm mb-6 relative z-10">Eligiendo el hardware TPV adecuado y el software apropiado junto a TPV Soluciones, dispondrás en tu negocio de una de las inversiones más fiables y avanzadas del sector profesional en cuanto a calidad de producto y servicio post-venta.</p>
+            <Link href="/quienes-somos" className="text-[#22C55E] font-bold text-sm uppercase tracking-wide hover:underline inline-flex items-center relative z-10">
               Leer más <span className="material-symbols-outlined ml-1 text-[16px]" translate="no">arrow_forward</span>
             </Link>
           </div>
@@ -530,7 +555,7 @@ export default function HomePageContent({ dict }: { dict: any }) {
 
           <div className="bg-white rounded-2xl overflow-hidden shadow-sm border border-outline-variant/30 group">
             <div className="h-48 bg-gray-200 overflow-hidden relative">
-              <img src="/images/logistics_solutions.png" alt="Logística" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
+              <img src="/images/promo_productivity_banner.png" alt="Logística" className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" />
             </div>
             <div className="p-6">
               <h3 className="font-bold text-[#0F172A] text-lg mb-3">Soluciones para Logística</h3>
@@ -546,17 +571,17 @@ export default function HomePageContent({ dict }: { dict: any }) {
       <section className="container mx-auto px-4 lg:px-8 py-12 border-t border-outline-variant/30 max-w-[1280px]">
         <div className="mb-8 flex flex-col md:flex-row justify-between items-start md:items-end gap-4">
           <div>
-            <p className="text-sm text-on-surface-variant mb-2">Resultados reales, opiniones reales.</p>
+            <p className="text-sm text-[#334155] mb-2">Resultados reales, opiniones reales.</p>
             <h2 className="text-2xl font-bold text-[#0F172A] uppercase tracking-wide">¿QUÉ DICEN NUESTROS CLIENTES?</h2>
           </div>
-          <Link className="text-sm font-medium text-on-surface-variant hover:text-[#0F172A] flex items-center transition-colors" href="/reviews">
+          <Link className="text-sm font-medium text-on-surface-variant hover:text-white flex items-center transition-colors" href="/reviews">
             Así nos valoran nuestros clientes <span className="material-symbols-outlined ml-2 text-[14px] bg-surface-container-high p-1 rounded-full" translate="no">chevron_right</span>
           </Link>
         </div>
         
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* Testimonial 1 */}
-          <div className="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col">
+          <div className="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col">
             <div className="flex items-center mb-4">
               <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center text-white font-bold text-lg mr-3">G</div>
               <div>
@@ -570,14 +595,14 @@ export default function HomePageContent({ dict }: { dict: any }) {
                 <p className="text-xs text-on-surface-variant">Reseñas de Google</p>
               </div>
             </div>
-            <h4 className="font-bold text-[#0F172A] mb-2 text-sm">Gemma Ibáñez</h4>
-            <p className="text-sm text-[#334155] flex-grow leading-relaxed">
+            <h4 className="font-bold text-white mb-2 text-sm">Gemma Ibáñez</h4>
+            <p className="text-sm text-on-surface-variant flex-grow leading-relaxed">
               Muy recomendables por atención y servicio. Llevé mi TPV pensando que estaba para el arrastre y me lo dejaron como nuevo. Es genial contar con soporte experto que resuelve dudas. Muchas gracias.
             </p>
           </div>
 
           {/* Testimonial 2 */}
-          <div className="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col">
+          <div className="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col">
             <div className="flex items-center mb-4">
               <div className="w-10 h-10 bg-purple-500 rounded-full flex items-center justify-center text-white font-bold text-lg mr-3">A</div>
               <div>
@@ -591,14 +616,14 @@ export default function HomePageContent({ dict }: { dict: any }) {
                 <p className="text-xs text-on-surface-variant">Reseñas de Google</p>
               </div>
             </div>
-            <h4 className="font-bold text-[#0F172A] mb-2 text-sm">Susana Moreno</h4>
-            <p className="text-sm text-[#334155] flex-grow leading-relaxed">
+            <h4 className="font-bold text-white mb-2 text-sm">Susana Moreno</h4>
+            <p className="text-sm text-on-surface-variant flex-grow leading-relaxed">
               Compramos todo el equipamiento para nuestro nuevo local y desde el primer momento el trato fue inmejorable y muy profesional. Todo llegó en perfecto estado y configurado. La relación calidad-precio es excelente.
             </p>
           </div>
 
           {/* Testimonial 3 */}
-          <div className="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/20 flex flex-col">
+          <div className="bg-white p-6 rounded-2xl shadow-sm border border-outline-variant/30 flex flex-col">
             <div className="flex items-center mb-4">
               <div className="w-10 h-10 bg-surface-container-high rounded-full flex items-center justify-center text-on-surface-variant mr-3">
                 <span className="material-symbols-outlined text-[20px]" translate="no">person</span>
@@ -614,8 +639,8 @@ export default function HomePageContent({ dict }: { dict: any }) {
                 <p className="text-xs text-on-surface-variant">Reseñas de Google</p>
               </div>
             </div>
-            <h4 className="font-bold text-[#0F172A] mb-2 text-sm">Rafael Bocero</h4>
-            <p className="text-sm text-[#334155] flex-grow leading-relaxed">
+            <h4 className="font-bold text-white mb-2 text-sm">Rafael Bocero</h4>
+            <p className="text-sm text-on-surface-variant flex-grow leading-relaxed">
               Compré un TPV reacondicionado y literalmente parece nuevo. Funciona perfectamente. Te asesoran muy bien y tienen los mejores precios del mercado. Les doy 5 estrellas por su servicio postventa.
             </p>
           </div>
@@ -624,7 +649,7 @@ export default function HomePageContent({ dict }: { dict: any }) {
 
       {/* VisitStore Section */}
       <section className="container mx-auto px-4 lg:px-8 py-12 mb-12 max-w-[1280px]">
-        <div className="bg-[#E6EEF5] rounded-2xl overflow-hidden flex flex-col md:flex-row shadow-sm border border-outline-variant/20">
+        <div className="bg-[#E6EEF5] rounded-2xl overflow-hidden flex flex-col md:flex-row shadow-sm border border-outline-variant/30">
           
           {/* Store Photo (Left) */}
           <div className="w-full md:w-1/2 relative min-h-[300px]">
@@ -639,10 +664,10 @@ export default function HomePageContent({ dict }: { dict: any }) {
           {/* Store Info & Map (Right) */}
           <div className="w-full md:w-1/2 p-8 flex flex-col justify-between">
             <div>
-              <h2 className="text-3xl md:text-5xl font-extrabold text-[#0F172A] uppercase leading-tight mb-4 flex items-end">
+              <h2 className="text-3xl md:text-5xl font-extrabold text-white uppercase leading-tight mb-4 flex items-end">
                 VISITA NUESTRA<br/>TIENDA <span className="material-symbols-outlined text-[#F59E0B] text-[40px] md:text-[56px] ml-2" translate="no">location_on</span>
               </h2>
-              <p className="text-lg text-[#0F172A] mb-6 font-medium">
+              <p className="text-lg text-white mb-6 font-medium">
                 PLAÇA DEL VIRREI AMAT, 9<br/>
                 08016, BARCELONA
               </p>
@@ -661,6 +686,50 @@ export default function HomePageContent({ dict }: { dict: any }) {
               />
             </div>
           </div>
+        </div>
+      </section>
+
+
+      {/* Bottom Promo Cards */}
+      <section className="container mx-auto px-4 lg:px-8 py-12 max-w-[1280px]">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+          
+          {/* New Arrivals Card */}
+          <div className="w-full bg-[#0F172A] rounded-3xl p-10 flex flex-col items-center text-center shadow-2xl relative overflow-hidden group border border-outline-variant/10">
+            {/* Subtle Glow */}
+            <div className="absolute top-[-20%] right-[-10%] w-64 h-64 bg-[#22C55E]/10 blur-[80px] rounded-full pointer-events-none group-hover:bg-[#22C55E]/20 transition-all duration-700"></div>
+            
+            <h3 className="text-3xl md:text-4xl font-black text-white mb-2 relative z-10 tracking-tight">Novedades</h3>
+            <p className="text-[#94A3B8] mb-8 relative z-10 text-sm font-medium">Descubre la última tecnología TPV</p>
+            
+            <div className="relative w-full flex justify-center mb-10 mt-auto">
+              <div className="absolute inset-0 bg-[#22C55E]/10 blur-[50px] rounded-full transform group-hover:scale-110 transition-all duration-700"></div>
+              <img src="/images/promo_new_arrivals.png" alt="Novedades" className="w-full max-w-[250px] md:max-w-[300px] h-48 md:h-56 object-contain group-hover:scale-110 group-hover:-translate-y-2 transition-transform duration-700 relative z-10 drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)]" />
+            </div>
+            
+            <Link href="/category/novedades" className="w-full sm:w-auto bg-[#22C55E] text-white font-bold text-[15px] py-4 px-12 rounded-xl hover:bg-[#16A34A] hover:shadow-[0_0_25px_rgba(34,197,94,0.4)] transition-all duration-300 relative z-10 hover:scale-105">
+              Ver Novedades
+            </Link>
+          </div>
+
+          {/* Best Sellers Card */}
+          <div className="w-full bg-[#0F172A] rounded-3xl p-10 flex flex-col items-center text-center shadow-2xl relative overflow-hidden group border border-outline-variant/10">
+            {/* Subtle Glow */}
+            <div className="absolute bottom-[-20%] left-[-10%] w-64 h-64 bg-[#22C55E]/10 blur-[80px] rounded-full pointer-events-none group-hover:bg-[#22C55E]/20 transition-all duration-700"></div>
+            
+            <h3 className="text-3xl md:text-4xl font-black text-white mb-2 relative z-10 tracking-tight">Más Vendidos</h3>
+            <p className="text-[#94A3B8] mb-8 relative z-10 text-sm font-medium">Los equipos favoritos de nuestros clientes</p>
+            
+            <div className="relative w-full flex justify-center mb-10 mt-auto">
+              <div className="absolute inset-0 bg-[#22C55E]/10 blur-[50px] rounded-full transform group-hover:scale-110 transition-all duration-700"></div>
+              <img src="/images/promo_best_sellers.png" alt="Más Vendidos" className="w-full max-w-[250px] md:max-w-[300px] h-48 md:h-56 object-contain group-hover:scale-110 group-hover:-translate-y-2 transition-transform duration-700 relative z-10 drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)]" />
+            </div>
+            
+            <Link href="/category/bestsellers" className="w-full sm:w-auto bg-[#22C55E] text-white font-bold text-[15px] py-4 px-12 rounded-xl hover:bg-[#16A34A] hover:shadow-[0_0_25px_rgba(34,197,94,0.4)] transition-all duration-300 relative z-10 hover:scale-105">
+              Comprar Ahora
+            </Link>
+          </div>
+
         </div>
       </section>
 
